@@ -6,7 +6,7 @@ The goal is to have clean 10LTS compatibility and to reduce dependencies on 3rd-
 
 ## :question: How does this work?
 
-To contribute, please send an email with the net sum you would like to pledge (at least 100€), your billing address, your company name and URL (for the list of pledges) to `typo3-coding AT oliverklee DOT de`.
+To contribute to the campaign, please send an email with the net sum you would like to pledge (at least 100€), your billing address, your company name and URL (for the list of pledges) to `typo3-coding AT oliverklee DOT de`.
 
 I will start work on each top-level milestone (and send the invoices for that milestone) once the corresponding milestone is finished. (And as long as a milestone is not completely financed, you will not receive an invoice for your pledge that covers the corresponding milestone.)
 
@@ -63,4 +63,4 @@ Financed: 0€ (0%)
 
 - 10000€: [WestlLotto.de](https://www.westlotto.de/)
 
-To contribute, please send an email with the net sum you would like to pledge (at least 100€) and your billing address to `typo3-coding AT oliverklee DOT de`.
+To contribute to the campaign, please send an email with the net sum you would like to pledge (at least 100€), your billing address, your company name and URL (for the list of pledges) to `typo3-coding AT oliverklee DOT de`.
