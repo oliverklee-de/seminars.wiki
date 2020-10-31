@@ -59,7 +59,8 @@ Financed: 0€ (0%)
 - 2600€ rewrite the form using Extbase/Fluid
 - create a Bootstrap-compatible HTML template
 
-## Campaign backers
+## :heart: Campaign backers
+
 - 10000€: [WestlLotto.de](https://www.westlotto.de/)
 
 To contribute, please send an email with the net sum you would like to pledge (at least 100€) and your billing address to `typo3-coding AT oliverklee DOT de`.
