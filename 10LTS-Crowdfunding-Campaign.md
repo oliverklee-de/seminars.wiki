@@ -1,2 +1,61 @@
 # Crowdfunding campaign for TYPO3 10LTS compatibility
 
+This extension will be compatible with TYPO3 10LTS. However, this requires quite a lot of work. This crowdfunding campaign will collect the funds for this work.
+
+The goal is to have clean 10LTS compatibility and to reduce dependencies on 3rd-party extensions (which have been a problem in the past).
+
+## How does this work?
+
+To contribute, please send an email with the net sum you would like to pledge (at least 100€), your billing address, your company name and URL (for the list of pledges) to `typo3-coding AT oliverklee DOT de`.
+
+I will start work on each top-level milestone (and send the invoices for that milestone) once the corresponding milestone is finished. (And as long as a milestone is not completely financed, you will not receive an invoice for your pledge that covers the corresponding milestone.)
+
+You can always increase you pledge, but you cannot reduce or cancel it.
+
+All prices listed in the milestones are net prices.
+
+## Milestones
+
+### Milestone 1: TYPO3 10LTS compatibility for seminars and all required extensions
+
+Total required financing: 9600€
+Financed: 9600€ (100%)
+
+- 450€: update the test extension `typo3_devsite` to 10LTS (required for manual testing)
+- 350€: update the extension `phpunit` to 10LTS (required for automated testing)
+- 2000€: update the extension `oelib` to 10LTS and clean it up
+- 800€: create extension for additional FE user fields (needed to drop dependencies on extensions like `sr_feuser_register`)
+- 4600€: fix outstanding seminars bugs, fix deprecation warnings, and prepare 10LTS compatibility, and automate things
+- 1400€: finish seminars 10LTS compatibility
+
+### Milestone 2: TYPO3 10LTS compatibility for onetimeaccount
+
+Total required financing: 1600€
+Financed: 400€ (25%)
+
+- rewrite it using Extbase/Fluid
+- use a Bootstrap-compatible HTML template
+- use the new extension for FE user fields
+
+### Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
+
+Total required financing: 2750€
+Financed: 0€ (0%)
+
+- 750€ create the required Extbase models and repositories
+- 2000€ rewrite the form using Extbase/Fluid
+- create a Bootstrap-compatible HTML template
+
+### Milestone 4: Rewrite the seminars registration form in Extbase/Fluid 
+
+Total required financing: 3350€
+Financed: 0€ (0%)
+
+- 750€ create the required Extbase models and repositories
+- 2600€ rewrite the form using Extbase/Fluid
+- create a Bootstrap-compatible HTML template
+
+## Campaign backers
+- 10000€: [WestlLotto.de](https://www.westlotto.de/)
+
+To contribute, please send an email with the net sum you would like to pledge (at least 100€) and your billing address to `typo3-coding AT oliverklee DOT de`.
