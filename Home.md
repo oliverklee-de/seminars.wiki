@@ -1,3 +1,3 @@
-# Crowdfunding for TYPO3 10 LTS compatibility
+# seminars TYPO3 extension
 
-(WIP)
+- [Crowdfunding campaign](https://github.com/oliverklee/ext-seminars/wiki/Crowdfunding-Campaign)
