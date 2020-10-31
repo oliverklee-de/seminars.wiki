@@ -4,7 +4,7 @@ This extension will be compatible with TYPO3 10LTS. However, this requires quite
 
 The goal is to have clean 10LTS compatibility and to reduce dependencies on 3rd-party extensions (which have been a problem in the past).
 
-## How does this work?
+## :question: How does this work?
 
 To contribute, please send an email with the net sum you would like to pledge (at least 100€), your billing address, your company name and URL (for the list of pledges) to `typo3-coding AT oliverklee DOT de`.
 
@@ -16,7 +16,7 @@ All prices listed in the milestones are net prices.
 
 ## Milestones
 
-### Milestone 1: TYPO3 10LTS compatibility for seminars and all required extensions
+### :heavy_check_mark: Milestone 1: TYPO3 10LTS compatibility for seminars and all required extensions
 
 Total required financing: 9600€
 
@@ -29,7 +29,7 @@ Financed: 9600€ (100%)
 - 4600€: fix outstanding seminars bugs, fix deprecation warnings, and prepare 10LTS compatibility, and automate things
 - 1400€: finish seminars 10LTS compatibility
 
-### Milestone 2: TYPO3 10LTS compatibility for onetimeaccount
+### :waning_crescent_moon: Milestone 2: TYPO3 10LTS compatibility for onetimeaccount
 
 Total required financing: 1600€
 
@@ -39,7 +39,7 @@ Financed: 400€ (25%)
 - use a Bootstrap-compatible HTML template
 - use the new extension for FE user fields
 
-### Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
+### :new_moon: Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
 
 Total required financing: 2750€
 
@@ -49,7 +49,7 @@ Financed: 0€ (0%)
 - 2000€ rewrite the form using Extbase/Fluid
 - create a Bootstrap-compatible HTML template
 
-### Milestone 4: Rewrite the seminars registration form in Extbase/Fluid 
+### :new_moon: Milestone 4: Rewrite the seminars registration form in Extbase/Fluid 
 
 Total required financing: 3350€
 
