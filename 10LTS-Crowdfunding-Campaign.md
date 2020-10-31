@@ -35,6 +35,8 @@ Total required financing: 1600€
 
 Financed: 400€ (25%)
 
+This will drop the dependency on the `mkforms` extension from the `onetimeaccount` extension.
+
 - rewrite it using Extbase/Fluid
 - use a Bootstrap-compatible HTML template
 - use the new extension for FE user fields
@@ -45,6 +47,8 @@ Total required financing: 2750€
 
 Financed: 0€ (0%)
 
+This is part 1 of dropping the dependency on the `mkforms` extension from the `seminars` extension.
+
 - 750€ create the required Extbase models and repositories
 - 2000€ rewrite the form using Extbase/Fluid
 - create a Bootstrap-compatible HTML template
@@ -54,6 +58,8 @@ Financed: 0€ (0%)
 Total required financing: 3350€
 
 Financed: 0€ (0%)
+
+This is part 2 of dropping the dependency on the `mkforms` extension from the `seminars` extension.
 
 - 750€ create the required Extbase models and repositories
 - 2600€ rewrite the form using Extbase/Fluid
