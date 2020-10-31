@@ -25,7 +25,7 @@ Financed: 9600€ (100%)
 - 450€: update the test extension `typo3_devsite` to 10LTS (required for manual testing)
 - 350€: update the extension `phpunit` to 10LTS (required for automated testing)
 - 2000€: update the extension `oelib` to 10LTS and clean it up
-- 800€: create extension for additional FE user fields (needed to drop dependencies on extensions like `sr_feuser_register`)
+- 800€: create a new extension for additional FE user fields (needed to drop dependencies on extensions like `sr_feuser_register`)
 - 4600€: fix outstanding seminars bugs, fix deprecation warnings, and prepare 10LTS compatibility, and automate things
 - 1400€: finish seminars 10LTS compatibility
 
