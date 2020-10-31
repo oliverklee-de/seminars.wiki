@@ -10,7 +10,7 @@ To contribute, please send an email with the net sum you would like to pledge (a
 
 I will start work on each top-level milestone (and send the invoices for that milestone) once the corresponding milestone is finished. (And as long as a milestone is not completely financed, you will not receive an invoice for your pledge that covers the corresponding milestone.)
 
-You can always increase you pledge, but you cannot reduce or cancel it.
+You can always increase you pledge, but you cannot reduce or cancel it. After milestone 1 is financed, you can also pledge for a certain milestone. I'd prefer to do the milestones in order, though. Also, pledging for a certain milestone will spread out the pledges, hence reducing the probability of more milestones getting full funding.
 
 All prices listed in the milestones are net prices.
 
@@ -19,6 +19,7 @@ All prices listed in the milestones are net prices.
 ### Milestone 1: TYPO3 10LTS compatibility for seminars and all required extensions
 
 Total required financing: 9600€
+
 Financed: 9600€ (100%)
 
 - 450€: update the test extension `typo3_devsite` to 10LTS (required for manual testing)
@@ -31,6 +32,7 @@ Financed: 9600€ (100%)
 ### Milestone 2: TYPO3 10LTS compatibility for onetimeaccount
 
 Total required financing: 1600€
+
 Financed: 400€ (25%)
 
 - rewrite it using Extbase/Fluid
@@ -40,6 +42,7 @@ Financed: 400€ (25%)
 ### Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
 
 Total required financing: 2750€
+
 Financed: 0€ (0%)
 
 - 750€ create the required Extbase models and repositories
@@ -49,6 +52,7 @@ Financed: 0€ (0%)
 ### Milestone 4: Rewrite the seminars registration form in Extbase/Fluid 
 
 Total required financing: 3350€
+
 Financed: 0€ (0%)
 
 - 750€ create the required Extbase models and repositories
