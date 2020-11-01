@@ -2,7 +2,13 @@
 
 This extension will be compatible with TYPO3 10LTS. However, this requires quite a lot of work. This crowdfunding campaign will collect the funds for this work.
 
-The goal is to have clean 10LTS compatibility and to reduce dependencies on 3rd-party extensions (which have been a problem in the past).
+The goals are to
+- have clean 10LTS compatibility
+- to reduce dependencies on 3rd-party extensions like mkforms, rn_base and sr_feuser_register (which have been a problem in the past)
+- to move the CI from Travis CI (which has been unreliably and slow in the past) to GitHub Actions
+- to have the extensions conform the current PSR-12 coding style
+- to move the extension classes to PSR-4 namespaces
+- to have no false positives when using the extension scanner
 
 ## :question: How does this work?
 
@@ -28,7 +34,7 @@ Financed: 9600€ (100%)
 - 350€: update the extension `phpunit` to 10LTS (required for automated testing)
 - 2000€: update the extension `oelib` to 10LTS and clean it up
 - 800€: create a new extension for additional FE user fields (needed to drop dependencies on extensions like `sr_feuser_register`)
-- 4600€: fix outstanding seminars bugs, fix deprecation warnings, and prepare 10LTS compatibility, and automate things
+- 4600€: fix outstanding seminars bugs, fix deprecation warnings, prepare 10LTS compatibility, finish the almost-finished feature of a BE timeslot wizard, and automate more things
 - 1400€: finish seminars 10LTS compatibility
 
 ### :waning_crescent_moon: Milestone 2: TYPO3 10LTS compatibility for onetimeaccount
