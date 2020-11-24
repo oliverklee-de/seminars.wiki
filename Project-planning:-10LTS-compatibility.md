@@ -8,7 +8,7 @@ No dependencies.
 
 ## 2 [PHPUnit 6.5.16 with support for PHP 7.4](https://github.com/oliverklee/ext-phpunit/milestone/5)
 
-Status: in progress
+Status: done
 
 No dependencies.
 
