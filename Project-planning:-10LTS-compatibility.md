@@ -4,11 +4,11 @@
 
 No dependencies.
 
-## 2 PHPUnit 6.5.16 with support for PHP 7.4
+## 2 [PHPUnit 6.5.16 with support for PHP 7.4](https://github.com/oliverklee/ext-phpunit/milestone/5)
 
 No dependencies.
 
-## 3 PHPUnit 7.5.22 with support for PHP 7.4
+## 3 [PHPUnit 7.5.22 with support for PHP 7.4](https://github.com/oliverklee/ext-phpunit/milestone/6)
 
 Depends on 2.
 
