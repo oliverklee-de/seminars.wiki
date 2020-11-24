@@ -32,6 +32,8 @@ Depends on 6.
 
 Depends on 2, 3, 6.
 
+(Milestone)[https://github.com/oliverklee/ext-seminars/milestone/15]
+
 ## 9 seminars 3.4.0 with bug fixes and a dependency on oelib 3.2.0
 
 Depends on 1, 4, 8.
