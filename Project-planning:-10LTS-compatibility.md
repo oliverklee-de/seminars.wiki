@@ -24,7 +24,7 @@ Depends on 4.
 
 No dependencies.
 
-## 7 onetimeaccount 4.2.0 with support for PHP 7.4
+## 7 [onetimeaccount 4.2.0 with support for PHP 7.4](https://github.com/oliverklee/ext-onetimeaccount/milestone/1)
 
 Depends on 6.
 
