@@ -28,11 +28,9 @@ No dependencies.
 
 Depends on 6.
 
-## 8 seminars 3.3.0 with support for PHP 7.4
+## 8 [seminars 3.3.0 with support for PHP 7.4](https://github.com/oliverklee/ext-seminars/milestone/15)
 
 Depends on 2, 3, 6.
-
-(Milestone)[https://github.com/oliverklee/ext-seminars/milestone/15]
 
 ## 9 seminars 3.4.0 with bug fixes and a dependency on oelib 3.2.0
 
