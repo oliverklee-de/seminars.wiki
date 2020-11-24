@@ -6,7 +6,7 @@ Status: not started
 
 No dependencies.
 
-## 2 [PHPUnit 6.5.16 with support for PHP 7.4](https://github.com/oliverklee/ext-phpunit/milestone/5)
+## 2 ~~[PHPUnit 6.5.16 with support for PHP 7.4](https://github.com/oliverklee/ext-phpunit/milestone/5)~~
 
 Status: done
 
@@ -30,7 +30,7 @@ Status: not started
 
 Depends on 4.
 
-## 6 rn_base and mkforms with support for PHP 7.4
+## 6 ~~rn_base and mkforms with support for PHP 7.4~~
 
 Status: done
 
