@@ -12,9 +12,9 @@ Status: done
 
 No dependencies.
 
-## 3 [PHPUnit 7.5.22 with support for PHP 7.4](https://github.com/oliverklee/ext-phpunit/milestone/6)
+## 3 ~~[PHPUnit 7.5.22 with support for PHP 7.4](https://github.com/oliverklee/ext-phpunit/milestone/6)~~
 
-Status: in progress
+Status: done
 
 Depends on 2.
 
