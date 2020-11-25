@@ -41,7 +41,7 @@ No dependencies.
 
 ## 7 [onetimeaccount 4.2.0 with support for PHP 7.4](https://github.com/oliverklee/ext-onetimeaccount/milestone/1)
 
-Status: not started
+Status: in progress
 
 Depends on 6.
 
