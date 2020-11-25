@@ -24,7 +24,7 @@ Status: in progress
 
 No dependencies.
 
-## 5 oelib 4.0.0 with support for TYPO3 V10, removed V8 compatibility, PHP >= 7.2
+## 5 [oelib 4.0.0 with support for TYPO3 V10, removed V8 compatibility, PHP >= 7.2](https://github.com/oliverklee/ext-oelib/milestone/2)
 
 Status: not started
 
