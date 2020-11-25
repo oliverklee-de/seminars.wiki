@@ -39,9 +39,9 @@ No dependencies.
 - [pull request for rn_base](https://github.com/digedag/rn_base/pull/201)
 - [pull request for mkforms](https://github.com/DMKEBUSINESSGMBH/typo3-mkforms/pull/113)
 
-## 7 [onetimeaccount 4.2.0 with support for PHP 7.4](https://github.com/oliverklee/ext-onetimeaccount/milestone/1)
+## 7 ~~[onetimeaccount 4.2.0 with support for PHP 7.4](https://github.com/oliverklee/ext-onetimeaccount/milestone/1)~~
 
-Status: in progress
+Status: done
 
 Depends on 6.
 
