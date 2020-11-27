@@ -51,7 +51,7 @@ Status: done
 
 Depends on 2, 3, 6.
 
-## 9 seminars 3.4.0 with bug fixes and a dependency on oelib 3.2.0
+## 9 [seminars 3.4.0 with bug fixes and a dependency on oelib 3.2.0](https://github.com/oliverklee/ext-seminars/milestone/16)
 
 Status: not started
 
@@ -65,7 +65,7 @@ Status: not started
 
 Depends on 1.
 
-## 11 seminars with support for TYPO3 V10, removed V8 compatibility, PHP >= 7.2
+## 11 [seminars 4.0.0 with support for TYPO3 V10, removed V8 compatibility, PHP >= 7.2](https://github.com/oliverklee/ext-seminars/milestone/10)
 
 Status: not started
 
