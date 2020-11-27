@@ -45,9 +45,9 @@ Status: done
 
 Depends on 6.
 
-## 8 [seminars 3.3.0 with support for PHP 7.4](https://github.com/oliverklee/ext-seminars/milestone/15)
+## 8 ~~[seminars 3.3.0 with support for PHP 7.4](https://github.com/oliverklee/ext-seminars/milestone/15)~~
 
-Status: in progress
+Status: done
 
 Depends on 2, 3, 6.
 
