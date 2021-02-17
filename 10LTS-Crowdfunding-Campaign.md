@@ -41,7 +41,7 @@ Financed: 9600€ (100%)
 
 Total required financing: 1600€
 
-Financed: 1200€ (75%)
+Financed: 1300€ (81%)
 
 This will drop the dependency on the `mkforms` extension from the `onetimeaccount` extension.
 
@@ -79,5 +79,6 @@ This is part 2 of dropping the dependency on the `mkforms` extension from the `s
 - 400€: FGS Kommunikation
 - 250€: [platzhirsche.net / SeminarPool GmbH](https://www.platzhirsche.net/)
 - 150€: [Bundesarbeitsgemeinschaft Schulgarten e.V. ](https://www.bag-schulgarten.de/)
+- 100€: [R2L2 borrelli & maschka gbr](https://www.r2l2.de/)
 
 To contribute to the campaign, please send an email with the net sum you would like to pledge (at least 100€), your billing address, your company name and URL (for the list of pledges) to `typo3-coding AT oliverklee DOT de`.
