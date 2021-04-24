@@ -54,7 +54,7 @@ Status: done
 
 Depends on 2, 3, 6.
 
-## 9 [seminars 3.4.0 with bug fixes and a dependency on oelib 3.2.0](https://github.com/oliverklee/ext-seminars/milestone/16)
+## 9 [seminars 3.4.0 with bug fixes and a dependency on oelib 3.3.0](https://github.com/oliverklee/ext-seminars/milestone/16)
 
 Status: in progress
 
