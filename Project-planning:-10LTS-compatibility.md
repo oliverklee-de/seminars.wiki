@@ -21,9 +21,9 @@ Status: done
 
 Depends on 2.
 
-## 4 [oelib 3.2.0 with cleanup, and bug fixes, namespaced classes](https://github.com/oliverklee/ext-oelib/milestone/1)
+## 4 ~~[oelib 3.2.0 and 3.3.0 with cleanup, and bug fixes, namespaced classes](https://github.com/oliverklee/ext-oelib/milestone/1)~~
 
-Status: in progress
+Status: done
 
 No dependencies.
 
@@ -56,7 +56,7 @@ Depends on 2, 3, 6.
 
 ## 9 [seminars 3.4.0 with bug fixes and a dependency on oelib 3.2.0](https://github.com/oliverklee/ext-seminars/milestone/16)
 
-Status: not started
+Status: in progress
 
 Depends on 1, 4, 8.
 
