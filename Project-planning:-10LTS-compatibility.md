@@ -2,15 +2,15 @@
 
 ## 1 Site package V3.1.0 and V4.0.0
 
-### 1.1 [3.1.0: Bug fixes, cleanup, PHP 8 compatibility](https://github.com/oliverklee/typo3-devsite/milestone/3)
+### 1.1 ~~[3.1.0: Bug fixes, cleanup, PHP 8 compatibility](https://github.com/oliverklee/typo3-devsite/milestone/3)~~
 
-Status: in progress
+Status: done
 
 No dependencies.
 
 ### 1.2 [4.0.0: Add support for TYPO3 10LTS, drop support for TYPO3 8LTS and PHP <= 7.2](https://github.com/oliverklee/typo3-devsite/milestone/1)
 
-Status: not started
+Status: in progress
 
 Depends on 1.1.
 
