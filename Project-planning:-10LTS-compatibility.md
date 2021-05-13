@@ -1,6 +1,6 @@
 # Work packages
 
-## 1 Site package V3.0.1 and V4.0.0
+## 1 Site package V3.1.0 and V4.0.0
 
 ### 1.1 [3.1.0: Bug fixes, cleanup, PHP 8 compatibility](https://github.com/oliverklee/typo3-devsite/milestone/3)
 
