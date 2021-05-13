@@ -2,12 +2,17 @@
 
 ## 1 Site package V3.0.1 and V4.0.0
 
-### 1.1 [3.0.1: Bug fixes and cleanup](https://github.com/oliverklee/typo3-devsite/milestone/3)
+### 1.1 [3.1.0: Bug fixes, cleanup, PHP 8 compatibility](https://github.com/oliverklee/typo3-devsite/milestone/3)
+
+Status: in progress
+
+No dependencies.
+
 ### 1.2 [4.0.0: Add support for TYPO3 10LTS, drop support for TYPO3 8LTS and PHP <= 7.2](https://github.com/oliverklee/typo3-devsite/milestone/1)
 
 Status: not started
 
-No dependencies.
+Depends on 1.1.
 
 ## 2 ~~[PHPUnit 6.5.16 with support for PHP 7.4](https://github.com/oliverklee/ext-phpunit/milestone/5)~~
 
