@@ -37,11 +37,11 @@ Financed: 9600€ (100%)
 - 4600€: fix outstanding seminars bugs, fix deprecation warnings, prepare 10LTS compatibility, finish the almost-finished feature of a BE timeslot wizard, and automate more things
 - 1400€: finish seminars 10LTS compatibility
 
-### :waning_crescent_moon: Milestone 2: TYPO3 10LTS compatibility for onetimeaccount
+### :heavy_check_mark: Milestone 2: TYPO3 10LTS compatibility for onetimeaccount
 
 Total required financing: 1600€
 
-Financed: 1300€ (81%)
+Financed: 1600€ (100%)
 
 This will drop the dependency on the `mkforms` extension from the `onetimeaccount` extension.
 
@@ -77,6 +77,7 @@ This is part 2 of dropping the dependency on the `mkforms` extension from the `s
 
 - 10000€: [WestLotto.de](https://www.westlotto.de/)
 - 400€: FGS Kommunikation
+- 300€: [mobivention GmbH](https://mobivention.com/)
 - 250€: [platzhirsche.net / SeminarPool GmbH](https://www.platzhirsche.net/)
 - 150€: [Bundesarbeitsgemeinschaft Schulgarten e.V. ](https://www.bag-schulgarten.de/)
 - 100€: [R2L2 borrelli & maschka gbr](https://www.r2l2.de/)
