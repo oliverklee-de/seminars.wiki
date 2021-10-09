@@ -87,7 +87,7 @@ Also add 10LTS compatibility to the mkforms extension.
 
 Status: not started
 
-Depends on 5, 10, 11.
+Depends on 5, 11.
 
 ## 13 Rewrite onetimeaccount with Extbase/Fluid for TYPO3 V9 and V10
 
