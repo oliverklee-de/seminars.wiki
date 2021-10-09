@@ -32,9 +32,9 @@ Status: done
 
 No dependencies.
 
-## 5 [oelib 4.0.0: add support for TYPO3 V10, drop V8 support, require PHP >= 7.2](https://github.com/oliverklee/ext-oelib/milestone/2)
+## 5 ~~[oelib 4.0.0: add support for TYPO3 V10, drop V8 support, require PHP >= 7.2](https://github.com/oliverklee/ext-oelib/milestone/2)~~
 
-Status: not started
+Status: done
 
 Depends on 4.
 
@@ -59,9 +59,9 @@ Status: done
 
 Depends on 2, 3, 6.
 
-## 9 [seminars 3.4.0 with bug fixes and a dependency on oelib 3.3.0](https://github.com/oliverklee/ext-seminars/milestone/16)
+## 9 ~~[seminars 3.4.0 with bug fixes and a dependency on oelib 3.3.0](https://github.com/oliverklee/ext-seminars/milestone/16)~~
 
-Status: in progress
+Status: done
 
 Depends on 1, 4, 8.
 
@@ -77,7 +77,7 @@ Depends on 1.
 
 This is the release with the breaking changes.
 
-Status: not started
+Status: in progress
 
 Depends on 1, 4, 9.
 
