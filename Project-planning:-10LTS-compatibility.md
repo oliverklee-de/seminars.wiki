@@ -73,7 +73,7 @@ Status: not started
 
 Depends on 1.
 
-## 11 [seminars 4.0.0, drop V8 compatibility, PHP >= 7.2](https://github.com/oliverklee/ext-seminars/milestone/10)
+## 11 ~~[seminars 4.0.0, drop V8 compatibility, PHP >= 7.2](https://github.com/oliverklee/ext-seminars/milestone/10)~~
 
 This is the release with the breaking changes.
 
