@@ -77,7 +77,7 @@ Depends on 1.
 
 This is the release with the breaking changes.
 
-Status: in progress
+Status: done
 
 Depends on 1, 4, 9.
 
@@ -85,7 +85,7 @@ Depends on 1, 4, 9.
 
 Also add 10LTS compatibility to the mkforms extension.
 
-Status: not started
+Status: in progress
 
 Depends on 5, 11.
 
