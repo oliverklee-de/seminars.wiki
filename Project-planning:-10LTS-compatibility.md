@@ -8,9 +8,9 @@ Status: done
 
 No dependencies.
 
-### 1.2 [4.0.0: Add support for TYPO3 10LTS, drop support for TYPO3 8LTS and PHP <= 7.2](https://github.com/oliverklee/typo3-devsite/milestone/1)
+### 1.2 ~~[4.0.0: Add support for TYPO3 10LTS, drop support for TYPO3 8LTS and PHP <= 7.2](https://github.com/oliverklee/typo3-devsite/milestone/1)~~
 
-Status: in progress
+Status: done
 
 Depends on 1.1.
 
