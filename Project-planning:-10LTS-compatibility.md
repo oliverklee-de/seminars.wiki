@@ -81,11 +81,11 @@ Status: done
 
 Depends on 1, 4, 9.
 
-## 12 [seminars 4.1.0: Add support for TYPO3 10LTS](https://github.com/oliverklee/ext-seminars/milestone/14)
+## 12 ~~[seminars 4.1.0: Add support for TYPO3 10LTS](https://github.com/oliverklee/ext-seminars/milestone/14)~~
 
 Also add 10LTS compatibility to the mkforms extension.
 
-Status: in progress
+Status: done
 
 Depends on 5, 11.
 
