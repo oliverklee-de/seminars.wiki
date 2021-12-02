@@ -75,7 +75,7 @@ This is part 2 of dropping the dependency on the `mkforms` extension from the `s
 
 ## :heart: Campaign backers
 
-- 10000€: [WestLotto.de](https://www.westlotto.de/)
+- 10000€ (9600¼ + 400€): [WestLotto.de](https://www.westlotto.de/)
 - 400€: FGS Kommunikation
 - 300€: [mobivention GmbH](https://mobivention.com/)
 - 250€: [platzhirsche.net / SeminarPool GmbH](https://www.platzhirsche.net/)
