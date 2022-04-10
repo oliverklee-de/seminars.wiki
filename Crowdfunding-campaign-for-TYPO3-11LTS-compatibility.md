@@ -22,6 +22,17 @@ All prices listed in the milestones are net prices.
 
 ## Milestones
 
+### :waxing_crescent_moon: Milestone 1: Make the ecosystem extensions 11LTS-compatible
+
+Total required financing: 1100€
+
+Financed: 300€ (27%)
+
+- 200€ phpunit
+- 800€ oelib
+- 100€ feuserextrafields
+
+
 ### :new_moon: Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
 
 Total required financing: 2750€
