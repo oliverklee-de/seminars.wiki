@@ -34,7 +34,7 @@ Financed: 300€ (27%)
 
 ### :new_moon: Milestone 2: Make the onetimeaccount extension 11LTS-compatible
 
-Total required financing: 10€
+Total required financing: 100€
 
 Financed: 0€ (0%)
 
