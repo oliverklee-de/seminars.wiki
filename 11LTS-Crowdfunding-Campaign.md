@@ -1,7 +1,5 @@
 # Crowdfunding campaign for TYPO3 11LTS compatibility
 
-WIP
-
 This extension will be compatible with TYPO3 11LTS. However, this requires quite a lot of work. This crowdfunding campaign will collect the funds for this work.
 
 The goals are to
