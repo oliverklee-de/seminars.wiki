@@ -1,0 +1,53 @@
+# Crowdfunding campaign for TYPO3 11LTS compatibility
+
+WIP
+
+This extension will be compatible with TYPO3 11LTS. However, this requires quite a lot of work. This crowdfunding campaign will collect the funds for this work.
+
+The goals are to
+- have clean 11LTS compatibility
+- to reduce dependencies on 3rd-party extensions like mkforms, rn_base and sr_feuser_register (which have been a problem in the past)
+
+## :question: How does this work?
+
+To contribute to the campaign, please send an email with the net sum you would like to pledge (at least 100€), your billing address, your company name and URL (for the list of pledges) to `typo3-coding AT oliverklee DOT de`.
+
+As a campaign backer, you will get a backlink from the seminars manual, regular update emails and beta versions to test and use.
+
+I will start work on each top-level milestone (and send the invoices for that milestone) once the corresponding milestone is finished. (And as long as a milestone is not completely financed, you will not receive an invoice for your pledge that covers the corresponding milestone.)
+
+You can always increase you pledge, but you cannot reduce or cancel it. After milestone 1 is financed, you can also pledge for a certain milestone. I'd prefer to do the milestones in order, though. Also, pledging for a certain milestone will spread out the pledges, hence reducing the probability of more milestones getting full funding.
+
+All prices listed in the milestones are net prices.
+
+## Milestones
+
+### :new_moon: Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
+
+Total required financing: 2750€
+
+Financed: 0€ (0%)
+
+This is part 1 of dropping the dependency on the `mkforms` extension from the `seminars` extension.
+
+- 750€ create the required Extbase models and repositories
+- 2000€ rewrite the form using Extbase/Fluid
+- create a Bootstrap-compatible HTML template
+
+### :new_moon: Milestone 4: Rewrite the seminars registration form in Extbase/Fluid 
+
+Total required financing: 3350€
+
+Financed: 0€ (0%)
+
+This is part 2 of dropping the dependency on the `mkforms` extension from the `seminars` extension.
+
+- 750€ create the required Extbase models and repositories
+- 2600€ rewrite the form using Extbase/Fluid
+- create a Bootstrap-compatible HTML template
+
+## :heart: Campaign backers
+
+- 300€: [MK Office - Monika Kaderabek](https://www.mk-office.ch/)
+
+To contribute to the campaign, please send an email with the net sum you would like to pledge (at least 100€), your billing address, your company name and URL (for the list of pledges) to `typo3-coding AT oliverklee DOT de`.
