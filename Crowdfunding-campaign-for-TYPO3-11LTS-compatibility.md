@@ -80,9 +80,9 @@ Financed: 0€ (0%)
 
 ### :new_moon: Milestone 7: Drop/update old things from seminars
 
-Total required financing: 0€
+Total required financing: 1000€
 
-Financed: 1000€ (0%)
+Financed: 0€ (0%)
 
 - 300€: drop 9LTS compatibility
 - 700€: fix PHPUnit deprecations, and upgrade PHPUnit, switch to the Core testing framework
