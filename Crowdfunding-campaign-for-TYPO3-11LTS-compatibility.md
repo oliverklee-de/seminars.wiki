@@ -32,6 +32,11 @@ Financed: 300€ (27%)
 - 800€ oelib
 - 100€ feuserextrafields
 
+### :new_moon: Milestone 2: Make the onetimeaccount extension 11LTS-compatible
+
+Total required financing: 10€
+
+Financed: 0€ (0%)
 
 ### :new_moon: Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
 
@@ -56,6 +61,37 @@ This is part 2 of dropping the dependency on the `mkforms` extension from the `s
 - 750€ create the required Extbase models and repositories
 - 2600€ rewrite the form using Extbase/Fluid
 - create a Bootstrap-compatible HTML template
+
+### :new_moon: Milestone 5: Rewrite the BE module in Extbase/Fluid 
+
+Total required financing: 800€
+
+Financed: 0€ (0%)
+
+### :new_moon: Milestone 6: Update old things from seminars
+
+Total required financing: 650€
+
+Financed: 0€ (0%)
+
+- 500€: upgrade the outdated link generation and configuration access
+- 100€: route enhancers (as replacement for RealURL)
+- 50€: use feuserextrafields for additional FE user fields
+
+### :new_moon: Milestone 7: Drop/update old things from seminars
+
+Total required financing: 0€
+
+Financed: 1000€ (0%)
+
+- 300€: drop 9LTS compatibility
+- 700€: fix PHPUnit deprecations, and upgrade PHPUnit, switch to the Core testing framework
+
+### :new_moon: Milestone 8: Make seminars 11LTS-compatible
+
+Total required financing: 1200€
+
+Financed: 0€ (0%)
 
 ## :heart: Campaign backers
 
