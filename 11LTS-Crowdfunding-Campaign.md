@@ -91,6 +91,24 @@ Total required financing: 1200€
 
 Financed: 0€ (0%)
 
+### :new_moon: Milestone 9: Rewrite the CSV export with Extbase/Fluid
+
+Total required financing: 1600€
+
+Financed: 0€ (0%)
+
+### :new_moon: Milestone 10: Rewrite the email code with Extbase/Fluid
+
+Total required financing: 1600€
+
+Financed: 0€ (0%)
+
+### :new_moon: Milestone 11: Rewrite the Scheduler tasks as Symfony Console commands
+
+Total required financing: 1200€
+
+Financed: 0€ (0%)
+
 ## :heart: Campaign backers
 
 - 300€: [MK Office - Monika Kaderabek](https://www.mk-office.ch/)
