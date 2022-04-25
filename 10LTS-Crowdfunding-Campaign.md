@@ -49,30 +49,6 @@ This will drop the dependency on the `mkforms` extension from the `onetimeaccoun
 - use a Bootstrap-compatible HTML template
 - use the new extension for FE user fields
 
-### :new_moon: Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
-
-Total required financing: 2750€
-
-Financed: 0€ (0%)
-
-This is part 1 of dropping the dependency on the `mkforms` extension from the `seminars` extension.
-
-- 750€ create the required Extbase models and repositories
-- 2000€ rewrite the form using Extbase/Fluid
-- create a Bootstrap-compatible HTML template
-
-### :new_moon: Milestone 4: Rewrite the seminars registration form in Extbase/Fluid 
-
-Total required financing: 3350€
-
-Financed: 0€ (0%)
-
-This is part 2 of dropping the dependency on the `mkforms` extension from the `seminars` extension.
-
-- 750€ create the required Extbase models and repositories
-- 2600€ rewrite the form using Extbase/Fluid
-- create a Bootstrap-compatible HTML template
-
 ## :heart: Campaign backers
 
 - 10000€ (9600€ + 400€): [WestLotto.de](https://www.westlotto.de/)
