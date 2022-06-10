@@ -20,27 +20,27 @@ All prices listed in the milestones are net prices.
 
 ## Milestones
 
-### :waxing_crescent_moon: Milestone 1: Make the ecosystem extensions 11LTS-compatible
+### :full_moon: Milestone 1: Make the ecosystem extensions 11LTS-compatible
 
 Total required financing: 1100€
 
-Financed: 300€ (27%)
+Financed: 100%
 
 - 200€ phpunit
 - 800€ oelib
 - 100€ feuserextrafields
 
-### :new_moon: Milestone 2: Make the onetimeaccount extension 11LTS-compatible
+### :full_moon: Milestone 2: Make the onetimeaccount extension 11LTS-compatible
 
 Total required financing: 100€
 
-Financed: 0€ (0%)
+Financed: 100%
 
-### :new_moon: Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
+### :full_moon: Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
 
 Total required financing: 2750€
 
-Financed: 0€ (0%)
+Financed: 100%
 
 This is part 1 of dropping the dependency on the `mkforms` extension from the `seminars` extension.
 
@@ -48,11 +48,11 @@ This is part 1 of dropping the dependency on the `mkforms` extension from the `s
 - 2000€ rewrite the form using Extbase/Fluid
 - create a Bootstrap-compatible HTML template
 
-### :new_moon: Milestone 4: Rewrite the seminars registration form in Extbase/Fluid 
+### :full_moon: Milestone 4: Rewrite the seminars registration form in Extbase/Fluid 
 
 Total required financing: 3350€
 
-Financed: 0€ (0%)
+Financed: 100%
 
 This is part 2 of dropping the dependency on the `mkforms` extension from the `seminars` extension.
 
@@ -60,42 +60,42 @@ This is part 2 of dropping the dependency on the `mkforms` extension from the `s
 - 2600€ rewrite the form using Extbase/Fluid
 - create a Bootstrap-compatible HTML template
 
-### :new_moon: Milestone 5: Rewrite the BE module in Extbase/Fluid 
+### :full_moon: Milestone 5: Rewrite the BE module in Extbase/Fluid 
 
 Total required financing: 800€
 
-Financed: 0€ (0%)
+Financed: 100%
 
-### :new_moon: Milestone 6: Update old things from seminars
+### :full_moon: Milestone 6: Update old things from seminars
 
 Total required financing: 650€
 
-Financed: 0€ (0%)
+Financed: 100%
 
 - 500€: upgrade the outdated link generation and configuration access
 - 100€: route enhancers (as replacement for RealURL)
 - 50€: use feuserextrafields for additional FE user fields
 
-### :new_moon: Milestone 7: Drop/update old things from seminars
+### :full_moon: Milestone 7: Drop/update old things from seminars
 
 Total required financing: 1000€
 
-Financed: 0€ (0%)
+Financed: 100%
 
 - 300€: drop 9LTS compatibility
 - 700€: fix PHPUnit deprecations, and upgrade PHPUnit, switch to the Core testing framework
 
-### :new_moon: Milestone 8: Make seminars 11LTS-compatible
+### :full_moon: Milestone 8: Make seminars 11LTS-compatible
 
 Total required financing: 1200€
 
-Financed: 0€ (0%)
+Financed: 100%
 
-### :new_moon: Milestone 9: Rewrite the CSV export with Extbase/Fluid
+### :waxing_crescent_moon: Milestone 9: Rewrite the CSV export with Extbase/Fluid
 
 Total required financing: 1600€
 
-Financed: 0€ (0%)
+Financed: 1200€ (75%)
 
 ### :new_moon: Milestone 10: Rewrite the email code with Extbase/Fluid
 
@@ -112,5 +112,7 @@ Financed: 0€ (0%)
 ## :heart: Campaign backers
 
 - 300€: [MK Office - Monika Kaderabek](https://www.mk-office.ch/)
+- 900€: [DiNITED GmbH](https://dinited.com/)
+- 10950€: [Deutsche Gesellschaft für Ernährung e.V.](https://www.dge.de/)
 
 To contribute to the campaign, please send an email with the net sum you would like to pledge (at least 100€), your billing address, your company name and URL (for the list of pledges) to `typo3-coding AT oliverklee DOT de`.
