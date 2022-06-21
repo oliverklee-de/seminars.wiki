@@ -91,17 +91,17 @@ Total required financing: 1200€
 
 Financed: 100%
 
-### :waxing_crescent_moon: Milestone 9: Rewrite the CSV export with Extbase/Fluid
+### :full_moon: Milestone 9: Rewrite the CSV export with Extbase/Fluid
 
 Total required financing: 1600€
 
-Financed: 1200€ (75%)
+Financed: 100%
 
-### :new_moon: Milestone 10: Rewrite the email code with Extbase/Fluid
+### :full_moon: Milestone 10: Rewrite the email code with Extbase/Fluid
 
 Total required financing: 1600€
 
-Financed: 0€ (0%)
+Financed: 100%
 
 ### :new_moon: Milestone 11: Rewrite the Scheduler tasks as Symfony Console commands
 
@@ -114,5 +114,6 @@ Financed: 0€ (0%)
 - 300€: [MK Office - Monika Kaderabek](https://www.mk-office.ch/)
 - 900€: [DiNITED GmbH](https://dinited.com/)
 - 10950€: [Deutsche Gesellschaft für Ernährung e.V.](https://www.dge.de/)
+- 2000€: [.hausformat GmbH](https://www.hausformat.com/)
 
 To contribute to the campaign, please send an email with the net sum you would like to pledge (at least 100€), your billing address, your company name and URL (for the list of pledges) to `typo3-coding AT oliverklee DOT de`.
