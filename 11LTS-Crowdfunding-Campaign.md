@@ -41,7 +41,9 @@ All prices listed in the milestones are net prices.
 
 ## Milestones
 
-### :full_moon: Milestone 1: Make the ecosystem extensions 11LTS-compatible
+### :heavy_check_mark: Milestone 1: Make the ecosystem extensions 11LTS-compatible
+
+Status: done
 
 Total required financing: 1100€
 
@@ -51,7 +53,9 @@ Financed: 100%
 - 800€ oelib
 - 100€ feuserextrafields
 
-### :full_moon: Milestone 2: Make the onetimeaccount extension 11LTS-compatible
+### :rocket: Milestone 2: Make the onetimeaccount extension 11LTS-compatible
+
+Status: in progress
 
 Total required financing: 100€
 
