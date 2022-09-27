@@ -6,6 +6,15 @@ The goals are to
 - have clean 11LTS compatibility
 - to reduce dependencies on 3rd-party extensions like mkforms, rn_base and sr_feuser_register (which have been a problem in the past)
 
+## TL;DR Overview
+
+| Extension         | 11LTS-compatible release  | 11LTS testing branch |
+|-------------------|---------------------------|----------------------|
+| oelib             | :heavy_check_mark: V5.0.0 | (not needed anymore) |
+| feuserextrafields | :heavy_check_mark: V5.1.0 | (not needed anymore) |
+| seminars          | (to do)                   | available            |
+| onetimeaccount    | :rocket: (in progress)    | available            |
+
 ## :question: How does this work?
 
 To contribute to the campaign, please send an email with the net sum you would like to pledge (at least 100€), your billing address, your company name and URL (for the list of pledges) to `typo3-coding AT oliverklee DOT de`.
