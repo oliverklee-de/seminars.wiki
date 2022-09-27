@@ -8,12 +8,16 @@ The goals are to
 
 ## TL;DR Overview
 
+### 11 LTS Compatibility status
+
 | Extension         | 11LTS-compatible release  | 11LTS testing branch |
 |-------------------|---------------------------|----------------------|
 | oelib             | :heavy_check_mark: V5.0.0 | (not needed anymore) |
 | feuserextrafields | :heavy_check_mark: V5.1.0 | (not needed anymore) |
 | onetimeaccount    | :rocket: (in progress)    | available            |
 | seminars          | (to do)                   | available            |
+
+### Feature Rewrite Status
 
 | Feature rewrite   | Status  |
 |-------------------|---------|
