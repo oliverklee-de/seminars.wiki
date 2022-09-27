@@ -12,8 +12,16 @@ The goals are to
 |-------------------|---------------------------|----------------------|
 | oelib             | :heavy_check_mark: V5.0.0 | (not needed anymore) |
 | feuserextrafields | :heavy_check_mark: V5.1.0 | (not needed anymore) |
-| seminars          | (to do)                   | available            |
 | onetimeaccount    | :rocket: (in progress)    | available            |
+| seminars          | (to do)                   | available            |
+
+| Feature rewrite   | Status  |
+|-------------------|---------|
+| FE editor         | (to do) |
+| registration form | (to do) |
+| BE module         | (to do) |
+| CSV export        | (to do) |
+| email code        | (to do) |
 
 ## :question: How does this work?
 
