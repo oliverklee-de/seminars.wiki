@@ -14,18 +14,18 @@ The goals are to
 |-------------------|---------------------------|----------------------|
 | oelib             | :heavy_check_mark: V5.0.0 | (not needed anymore) |
 | feuserextrafields | :heavy_check_mark: V5.1.0 | (not needed anymore) |
-| onetimeaccount    | :rocket: (in progress)    | available            |
+| onetimeaccount    | :heavy_check_mark: V6.1.0 | (not needed anymore) |
 | seminars          | (to do)                   | available            |
 
 ### Feature Rewrite Status
 
-| Feature rewrite   | Status  |
-|-------------------|---------|
-| FE editor         | (to do) |
-| registration form | (to do) |
-| BE module         | (to do) |
-| CSV export        | (to do) |
-| email code        | (to do) |
+| Feature rewrite   | Status        |
+|-------------------|---------------|
+| FE editor         | (in progress) |
+| registration form | (to do)       |
+| BE module         | (to do)       |
+| CSV export        | (to do)       |
+| email code        | (to do)       |
 
 ## :question: How does this work?
 
@@ -53,21 +53,23 @@ Financed: 100%
 - 800€ oelib
 - 100€ feuserextrafields
 
-### :rocket: Milestone 2: Make the onetimeaccount extension 11LTS-compatible
+### :heavy_check_mark: Milestone 2: Make the onetimeaccount extension 11LTS-compatible
 
-Status: in progress
+Status: done
 
 Total required financing: 100€
 
 Financed: 100%
 
-### :full_moon: Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
+### :rocket: Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
 
 Total required financing: 2750€
 
 Financed: 100%
 
 This is part 1 of dropping the dependency on the `mkforms` extension from the `seminars` extension.
+
+Status: in progress
 
 - 750€ create the required Extbase models and repositories
 - 2000€ rewrite the form using Extbase/Fluid
