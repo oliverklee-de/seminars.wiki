@@ -19,13 +19,13 @@ The goals are to
 
 ### Feature Rewrite Status
 
-| Feature rewrite   | Status        |
-|-------------------|---------------|
-| FE editor         | (in progress) |
-| registration form | (to do)       |
-| BE module         | (to do)       |
-| CSV export        | (to do)       |
-| email code        | (to do)       |
+| Feature rewrite   | Status                    |
+|-------------------|---------------------------|
+| FE editor         | :heavy_check_mark: (done) |
+| registration form | :rocket: (in progress)    |
+| BE module         | (to do)                   |
+| CSV export        | (to do)                   |
+| email code        | (to do)                   |
 
 ## :question: How does this work?
 
@@ -61,7 +61,7 @@ Total required financing: 100€
 
 Financed: 100%
 
-### :rocket: Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
+### :heavy_check_mark: Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
 
 Total required financing: 2750€
 
@@ -69,19 +69,21 @@ Financed: 100%
 
 This is part 1 of dropping the dependency on the `mkforms` extension from the `seminars` extension.
 
-Status: in progress
+Status: done
 
 - 750€ create the required Extbase models and repositories
 - 2000€ rewrite the form using Extbase/Fluid
 - create a Bootstrap-compatible HTML template
 
-### :full_moon: Milestone 4: Rewrite the seminars registration form in Extbase/Fluid 
+### :rocket: Milestone 4: Rewrite the seminars registration form in Extbase/Fluid 
 
 Total required financing: 3350€
 
 Financed: 100%
 
 This is part 2 of dropping the dependency on the `mkforms` extension from the `seminars` extension.
+
+Status: in progress
 
 - 750€ create the required Extbase models and repositories
 - 2600€ rewrite the form using Extbase/Fluid
