@@ -101,8 +101,7 @@ Total required financing: 650€
 
 Financed: 100%
 
-- 500€: upgrade the outdated link generation and configuration access
-- 100€: route enhancers (as replacement for RealURL)
+- 600€: upgrade the outdated link generation and configuration access
 - 50€: use feuserextrafields for additional FE user fields
 
 ### :full_moon: Milestone 7: Drop/update old things from seminars
