@@ -113,7 +113,7 @@ Total required financing: 1000€
 Financed: 100%
 
 - 300€: drop 9LTS compatibility
-- 700€: fix PHPUnit deprecations, and upgrade PHPUnit, switch to the Core testing framework
+- 700€: fix PHPUnit deprecations, and upgrade PHPUnit
 
 ### :full_moon: Milestone 8: Make seminars 11LTS-compatible
 
