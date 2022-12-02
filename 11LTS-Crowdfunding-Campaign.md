@@ -22,8 +22,8 @@ The goals are to
 | Feature rewrite   | Status                    |
 |-------------------|---------------------------|
 | FE editor         | :heavy_check_mark: (done) |
-| registration form | :rocket: (in progress)    |
-| BE module         | (to do)                   |
+| registration form | :heavy_check_mark: (done) |
+| BE module         | :rocket: (in progress)    |
 | CSV export        | (to do)                   |
 | email code        | (to do)                   |
 
@@ -43,7 +43,7 @@ All prices listed in the milestones are net prices.
 
 ### :heavy_check_mark: Milestone 1: Make the ecosystem extensions 11LTS-compatible
 
-Status: done
+Status: :heavy_check_mark: done
 
 Total required financing: 1100€
 
@@ -55,7 +55,7 @@ Financed: 100%
 
 ### :heavy_check_mark: Milestone 2: Make the onetimeaccount extension 11LTS-compatible
 
-Status: done
+Status: :heavy_check_mark: done
 
 Total required financing: 100€
 
@@ -69,13 +69,13 @@ Financed: 100%
 
 This is part 1 of dropping the dependency on the `mkforms` extension from the `seminars` extension.
 
-Status: done
+Status: :heavy_check_mark: done
 
 - 750€ create the required Extbase models and repositories
 - 2000€ rewrite the form using Extbase/Fluid
 - create a Bootstrap-compatible HTML template
 
-### :rocket: Milestone 4: Rewrite the seminars registration form in Extbase/Fluid 
+### :heavy_check_mark: Milestone 4: Rewrite the seminars registration form in Extbase/Fluid 
 
 Total required financing: 3350€
 
@@ -83,17 +83,19 @@ Financed: 100%
 
 This is part 2 of dropping the dependency on the `mkforms` extension from the `seminars` extension.
 
-Status: in progress
+Status: :heavy_check_mark: done
 
 - 750€ create the required Extbase models and repositories
 - 2600€ rewrite the form using Extbase/Fluid
 - create a Bootstrap-compatible HTML template
 
-### :full_moon: Milestone 5: Rewrite the BE module in Extbase/Fluid 
+### :rocket: Milestone 5: Rewrite the BE module in Extbase/Fluid 
 
 Total required financing: 800€
 
 Financed: 100%
+
+Status: :rocket: in progress
 
 ### :full_moon: Milestone 6: Update old things from seminars
 
@@ -131,11 +133,9 @@ Total required financing: 1600€
 
 Financed: 100%
 
-### :new_moon: Milestone 11: Rewrite the Scheduler tasks as Symfony Console commands
+### ~~:new_moon: Milestone 11: Rewrite the Scheduler tasks as Symfony Console commands~~
 
-Total required financing: 1200€
-
-Financed: 0€ (0%)
+This milestone has been moved to the next crowdfunding campaign.
 
 ## :heart: Campaign backers
 
