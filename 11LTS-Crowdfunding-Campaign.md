@@ -15,7 +15,7 @@ The goals are to
 | oelib             | :heavy_check_mark: V5.0.0 | (not needed anymore) |
 | feuserextrafields | :heavy_check_mark: V5.1.0 | (not needed anymore) |
 | onetimeaccount    | :heavy_check_mark: V6.1.0 | (not needed anymore) |
-| seminars          | (to do)                   | available            |
+| seminars          | :heavy_check_mark: V6.1.0 | (not needed anymore) |
 
 ### Feature Rewrite Status
 
@@ -23,8 +23,8 @@ The goals are to
 |-------------------|---------------------------|
 | FE editor         | :heavy_check_mark: (done) |
 | registration form | :heavy_check_mark: (done) |
-| BE module         | :rocket: (in progress)    |
-| CSV export        | (to do)                   |
+| BE module         | :heavy_check_mark: (done) |
+| CSV export        | :rocket: (in progress)    |
 | email code        | (to do)                   |
 
 ## :question: How does this work?
@@ -63,13 +63,13 @@ Financed: 100%
 
 ### :heavy_check_mark: Milestone 3: Rewrite the seminars FE editor in Extbase/Fluid 
 
+Status: :heavy_check_mark: done
+
 Total required financing: 2750€
 
 Financed: 100%
 
 This is part 1 of dropping the dependency on the `mkforms` extension from the `seminars` extension.
-
-Status: :heavy_check_mark: done
 
 - 750€ create the required Extbase models and repositories
 - 2000€ rewrite the form using Extbase/Fluid
@@ -89,15 +89,17 @@ Status: :heavy_check_mark: done
 - 2600€ rewrite the form using Extbase/Fluid
 - create a Bootstrap-compatible HTML template
 
-### :rocket: Milestone 5: Rewrite the BE module in Extbase/Fluid 
+### :heavy_check_mark: Milestone 5: Rewrite the BE module in Extbase/Fluid 
+
+Status: :heavy_check_mark: done
 
 Total required financing: 800€
 
 Financed: 100%
 
-Status: :rocket: in progress
+### :heavy_check_mark: Milestone 6: Update old things from seminars
 
-### :full_moon: Milestone 6: Update old things from seminars
+Status: :heavy_check_mark: done
 
 Total required financing: 650€
 
@@ -106,7 +108,9 @@ Financed: 100%
 - 600€: upgrade the outdated link generation and configuration access
 - 50€: use feuserextrafields for additional FE user fields
 
-### :full_moon: Milestone 7: Drop/update old things from seminars
+### :heavy_check_mark: Milestone 7: Drop/update old things from seminars
+
+Status: :heavy_check_mark: done
 
 Total required financing: 1000€
 
@@ -115,13 +119,17 @@ Financed: 100%
 - 300€: drop 9LTS compatibility
 - 700€: fix PHPUnit deprecations, and upgrade PHPUnit
 
-### :full_moon: Milestone 8: Make seminars 11LTS-compatible
+### :heavy_check_mark: Milestone 8: Make seminars 11LTS-compatible
+
+Status: :heavy_check_mark: done
 
 Total required financing: 1200€
 
 Financed: 100%
 
-### :full_moon: Milestone 9: Rewrite the CSV export with Extbase/Fluid
+### :rocket: Milestone 9: Rewrite the CSV export with Extbase/Fluid
+
+Status: :rocket: in progress
 
 Total required financing: 1600€
 
