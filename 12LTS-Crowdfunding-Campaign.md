@@ -81,7 +81,7 @@ All prices listed in the milestones are net prices.
 
 ### :new_moon: Milestone 6: Basic 12 LTS compatibility for the ecosystem extensions
 
-Just get the automated tests and the code to work, but do not make it clean of fix any deprecations. Also update the TCA as needed.
+Just get the automated tests and the code to work, but do not make it clean of fix any deprecations. Also update the TCA as needed. Go through all extension scanner warnings and fix the positive cases.
 
 - testing TYPO3 distribution
 - testing site package
@@ -92,7 +92,7 @@ Just get the automated tests and the code to work, but do not make it clean of f
 
 ### :new_moon: Milestone 7: Basic 12 LTS compatibility for seminars
 
-Just get the automated tests and the code to work, but do not make it clean of fix any deprecations. Also update the TCA as needed.
+Just get the automated tests and the code to work, but do not make it clean of fix any deprecations. Also update the TCA as needed. Go through all extension scanner warnings and fix the positive cases.
 
 - ca. 200 extension scanner warnings
 
