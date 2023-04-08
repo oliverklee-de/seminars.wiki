@@ -30,16 +30,39 @@ You can always increase you pledge, but you cannot reduce or cancel it. After mi
 
 All prices listed in the milestones are net prices.
 
-### :new_moon: Milestone 1: Fix some open bugs in the extension and do some cleanup
+### :new_moon: Milestone 1: Fix some open bugs in the extensions and do some cleanup
 
 - [oelib: 3 bugs](https://github.com/oliverklee/ext-oelib/labels/bug)
 - [onetimeaccount: 7 bugs](https://github.com/oliverklee/ext-onetimeaccount/labels/bug)
 - [seminars: 23 bugs](https://github.com/oliverklee/ext-seminars/labels/bug)
+- also switch TypoScript includes to always use `@import`
 
 ### :new_moon: Milestone 2: Tests streamlining
 
 - switch the seminars tests from `nimut/testing-framework` to `typo3/testing-framework`
+  - 79 unit testcases
+  - 44 functional testcases
 - make all data providers static (in preparation for PHPUnit 9)
+  - feuserextrafields: 4
+  - oelib: 84
+  - onetimeaccount: 6
+  - seminars: 91
+
+### :new_moon: Milestone 3: Drop old things
+
+- drop TYPO3 10LTS support
+- drop things marked as deprecated
+  - phpunit: 1
+  - feuserextrafields: 2
+  - oelib: 49
+  - seminars: 16
+- drop support for PHP 7.2 and 7.3
+
+### :new_moon: Milestone 4: PHPUnit and PHP language level upgrade
+
+- switch to the latest TYPO3 Rector version
+- upgrade all extensions to PHPUnit 9
+- upgrade the code use PHP 7.4 language level features
 
 
 ## :heart: Campaign backers
