@@ -85,9 +85,9 @@ Just get the automated tests and the code to work, but do not make it clean of f
 
 - testing TYPO3 distribution
 - testing site package
-- phpunit: 1 extension scanner warning
-- feuserextrafields: 4 extension scanner warnings
-- oelib: 18 extension scanner warnings
+- phpunit: 1 extension scanner warning, 0 files changes by Rector
+- feuserextrafields: 4 extension scanner warnings, 2 files changed by Rector
+- oelib: 18 extension scanner warnings, 10 files changed by Rector
 - onetimeaccount: 1 extension scanner warning
 
 ### :new_moon: Milestone 7: Basic 12 LTS compatibility for seminars
