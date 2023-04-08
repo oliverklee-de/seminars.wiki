@@ -61,6 +61,12 @@ All prices listed in the milestones are net prices.
   - seminars: 16
 - drop support for PHP 7.2 and 7.3
 - move the removal of some deprecated thing one major version later (where it is not practical to update the callers yet)
+- drop obsolete TYPO3 version switches and `method_exists` calls:
+  - phpunit: 0
+  - feuserextrafields: 6
+  - oelib: 81
+  - onetimeaccount: 0
+  - seminars: 54
 
 ### :new_moon: Milestone 4: PHPUnit and PHP language level upgrade
 
@@ -71,6 +77,10 @@ All prices listed in the milestones are net prices.
 - reformat the code with the TYPO3 Core CS-Fixer rules
 - upgrade all extensions to `typo3/testing-framework` V7
 - switch the DB fixtures from XML to CSV
+  - feuserextrafields: 8
+  - oelib: 8
+  - onetimeaccount: 1
+  - seminars: 143
 
 ### :new_moon: Milestone 5: Stop calling deprecated code
 
