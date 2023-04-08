@@ -81,13 +81,20 @@ All prices listed in the milestones are net prices.
 
 ### :new_moon: Milestone 6: Basic 12 LTS compatibility for the ecosystem extensions
 
-Just get the automated tests and the code to work, but do not make it clean of fix any deprecations.
+Just get the automated tests and the code to work, but do not make it clean of fix any deprecations. Also update the TCA as needed.
 
 - testing TYPO3 distribution
 - testing site package
-- phpunit
-- oelib
+- phpunit: 1 extension scanner warning
+- feuserextrafields: 4 extension scanner warnings
+- oelib: 18 extension scanner warnings
+- onetimeaccount: 1 extension scanner warning
 
+### :new_moon: Milestone 7: Basic 12 LTS compatibility for seminars
+
+Just get the automated tests and the code to work, but do not make it clean of fix any deprecations. Also update the TCA as needed.
+
+- ca. 200 extension scanner warnings
 
 ## :heart: Campaign backers
 
