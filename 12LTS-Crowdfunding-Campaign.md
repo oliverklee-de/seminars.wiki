@@ -107,6 +107,27 @@ Just get the automated tests and the code to work, but do not make it clean of f
 - ca. 200 extension scanner warnings
 - 78 files changed by Rector
 
+### :new_moon: Milestone 8: Rewrite the registration engine
+
+This is a dependency of almost every seminars plugin and hence is the main blocker for the migration to Extbase/Fluid. It takes care of processing registrations and unregistations, calculating vacancies, and sending out emails. It has 1216 lines in the current seminars `main` branch. A secondary goal of the rewrite is to avoid race conditions when multiple persons are registering in parallel.
+
+
+### :new_moon: Milestone 9: Extbase/Fluid rewrite: single view
+
+### :new_moon: Milestone 10: Extbase/Fluid rewrite: list view (without filtering, and without flexible sorting)
+
+### :new_moon: Milestone 11: Extbase/Fluid rewrite: filter/search form for the list view
+
+### :new_moon: Milestone 12: Extbase/Fluid rewrite: category list
+
+### :new_moon: Milestone 13: Extbase/Fluid rewrite: "my events" list
+
+### :new_moon: Milestone 14: Extbase/Fluid rewrite: event headline
+
+### :new_moon: Milestone 15: Extbase/Fluid rewrite: FE list of registrations
+
+### :new_moon: Milestone 16: Extbase/Fluid rewrite: topic list
+
 ## :heart: Campaign backers
 
 - (your name here)
