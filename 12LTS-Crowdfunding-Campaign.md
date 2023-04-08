@@ -30,9 +30,9 @@ You can always increase you pledge, but you cannot reduce or cancel it. After mi
 
 All prices listed in the milestones are net prices.
 
-### :new_moon: Milestone 1: Fix some open bugs in the extensions and do some cleanup
+### :new_moon: Milestone 1: Fix some open bugs in the extensions, do some cleanup, create a documentation extension
 
-Total required financing: 1000€
+Total required financing: 1400€
 
 - [oelib: 3 bugs](https://github.com/oliverklee/ext-oelib/labels/bug)
 - [onetimeaccount: 7 bugs](https://github.com/oliverklee/ext-onetimeaccount/labels/bug)
@@ -41,6 +41,7 @@ Total required financing: 1000€
 - raise all extensions to PHPStan level 9 (without fixing the additionally-found issues)
 - enable the bleeding edge PHPStan rules for all extensions
 - add the crowdfunding campaign announcements to various parts of the seminars, onetimeaccount and feuserextrafields extensions
+- create and link an example extension that documents how to extend the feuserextrafields and onetimeaccount extensions
 
 ### :new_moon: Milestone 2: Tests streamlining
 
