@@ -168,6 +168,12 @@ Total required financing: 2400€
 
 Total required financing: 2400€
 
+### :new_moon: Milestone 19: Drop the marker-based templates and the `AbstractPlugin`-based plugins from seminars
+
+The tricky part here is to remove those parts one by one without breaking anything else.
+
+Total required financing: 1600€
+
 ## :heart: Campaign backers
 
 - (your name here)
