@@ -49,6 +49,7 @@ All prices listed in the milestones are net prices.
   - oelib: 84
   - onetimeaccount: 6
   - seminars: 91
+- stop using `setMethods()` in the tests: 7 (seminars)
 
 ### :new_moon: Milestone 3: Drop old things
 
@@ -66,6 +67,12 @@ All prices listed in the milestones are net prices.
 - upgrade all extensions to PHPUnit 9
 - upgrade the code use PHP 7.4 language level features
 
+### :new_moon: Milestone 5: Stop calling deprecated code
+
+- feuserextrafields: 52
+- oelib: 367
+- onetimeaccount: 7
+- seminars: 367
 
 ## :heart: Campaign backers
 
