@@ -3,7 +3,7 @@
 This extension will be compatible with TYPO3 12LTS. However, this requires quite a lot of work. This crowdfunding campaign will collect the funds for this work.
 
 The goals are to
-- have clean 11LTS compatibility
+- have clean 12LTS compatibility
 - replace the use of `AbstractPlugin` and marker-based templates with a partial rewrite with Extbase/Fluid
 
 ## TL;DR Overview
