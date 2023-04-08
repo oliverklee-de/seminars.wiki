@@ -1,0 +1,49 @@
+# Crowdfunding campaign for TYPO3 12LTS compatibility
+
+This extension will be compatible with TYPO3 12LTS. However, this requires quite a lot of work. This crowdfunding campaign will collect the funds for this work.
+
+The goals are to
+- have clean 11LTS compatibility
+- replace the use of `AbstractPlugin` and marker-based templates with a partial rewrite with Extbase/Fluid
+
+## TL;DR Overview
+
+### 12 LTS Compatibility status
+
+| Extension         | 12LTS-compatible release  | 12LTS testing branch |
+|-------------------|---------------------------|----------------------|
+| phpunit           | (to do)                   | (not available yet)  |
+| oelib             | (to do)                   | (not available yet)  |
+| feuserextrafields | (to do)                   | (not available yet)  |
+| onetimeaccount    | (to do)                   | (not available yet)  |
+| seminars          | (to do)                   | (not available yet)  |
+
+## :question: How does this work?
+
+To contribute to the campaign, please send an email with the net sum you would like to pledge (at least 100€), your billing address, your company name and URL (for the list of pledges) to `typo3-coding AT oliverklee DOT de`.
+
+As a campaign backer, you will get a backlink from the seminars manual, regular update emails and beta versions to test and use.
+
+I will start work on each top-level milestone (and send the invoices for that milestone) once the corresponding milestone is finished. (And as long as a milestone is not completely financed, you will not receive an invoice for your pledge that covers the corresponding milestone.)
+
+You can always increase you pledge, but you cannot reduce or cancel it. After milestone 1 is financed, you can also pledge for a certain milestone. I'd prefer to do the milestones in order, though. Also, pledging for a certain milestone will spread out the pledges, hence reducing the probability of more milestones getting full funding.
+
+All prices listed in the milestones are net prices.
+
+### :new_moon: Milestone 1: Fix some open bugs in the extension and do some cleanup
+
+- [oelib: 3 bugs](https://github.com/oliverklee/ext-oelib/labels/bug)
+- [onetimeaccount: 7 bugs](https://github.com/oliverklee/ext-onetimeaccount/labels/bug)
+- [seminars: 23 bugs](https://github.com/oliverklee/ext-seminars/labels/bug)
+
+### :new_moon: Milestone 2: Tests streamlining
+
+- switch the seminars tests from `nimut/testing-framework` to `typo3/testing-framework`
+- make all data providers static (in preparation for PHPUnit 9)
+
+
+## :heart: Campaign backers
+
+- (your name here)
+
+To contribute to the campaign, please send an email with the net sum you would like to pledge (at least 100€), your billing address, your company name and URL (for the list of pledges) to `typo3-coding AT oliverklee DOT de`.
