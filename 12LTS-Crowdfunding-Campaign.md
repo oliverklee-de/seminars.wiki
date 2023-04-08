@@ -66,6 +66,7 @@ All prices listed in the milestones are net prices.
 - switch to the latest TYPO3 Rector version
 - upgrade all extensions to PHPUnit 9
 - upgrade the code use PHP 7.4 language level features
+- add more native type declarations (also with callables)
 
 ### :new_moon: Milestone 5: Stop calling deprecated code
 
