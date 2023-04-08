@@ -4,7 +4,7 @@ This extension will be compatible with TYPO3 12LTS. However, this requires quite
 
 The goals are to
 - have clean 12LTS compatibility
-- replace the use of `AbstractPlugin` and marker-based templates with a partial rewrite with Extbase/Fluid
+- replace the use of `AbstractPlugin` and marker-based templates with a partial rewrite with Extbase/Fluid (with an extremely high coverage of automated tests)
 
 ## TL;DR Overview
 
