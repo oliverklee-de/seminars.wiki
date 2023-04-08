@@ -95,7 +95,7 @@ Just get the automated tests and the code to work, but do not make it clean of f
 Just get the automated tests and the code to work, but do not make it clean of fix any deprecations. Also update the TCA as needed. Go through all extension scanner warnings and fix the positive cases.
 
 - ca. 200 extension scanner warnings
-- x files changed by Rector
+- 78 files changed by Rector
 
 ## :heart: Campaign backers
 
