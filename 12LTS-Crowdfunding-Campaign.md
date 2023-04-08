@@ -36,6 +36,8 @@ All prices listed in the milestones are net prices.
 - [onetimeaccount: 7 bugs](https://github.com/oliverklee/ext-onetimeaccount/labels/bug)
 - [seminars: 23 bugs](https://github.com/oliverklee/ext-seminars/labels/bug)
 - also switch TypoScript includes to always use `@import`
+- raise all extensions to PHPStan level 9 (without fixing the additionally-found issues)
+- enable the bleeding edge PHPStan rules for all extensions
 
 ### :new_moon: Milestone 2: Tests streamlining
 
