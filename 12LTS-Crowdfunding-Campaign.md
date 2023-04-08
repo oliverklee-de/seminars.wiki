@@ -74,10 +74,10 @@ All prices listed in the milestones are net prices.
 
 ### :new_moon: Milestone 5: Stop calling deprecated code
 
-- feuserextrafields: 52
-- oelib: 367
-- onetimeaccount: 7
-- seminars: 367
+- feuserextrafields: 52 calls
+- oelib: 367 calls
+- onetimeaccount: 7 calls
+- seminars: 367 calls
 
 ### :new_moon: Milestone 6: Basic 12 LTS compatibility for the ecosystem extensions
 
