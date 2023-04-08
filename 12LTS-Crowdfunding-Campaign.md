@@ -32,14 +32,19 @@ All prices listed in the milestones are net prices.
 
 ### :new_moon: Milestone 1: Fix some open bugs in the extensions and do some cleanup
 
+Total required financing: 1000€
+
 - [oelib: 3 bugs](https://github.com/oliverklee/ext-oelib/labels/bug)
 - [onetimeaccount: 7 bugs](https://github.com/oliverklee/ext-onetimeaccount/labels/bug)
 - [seminars: 23 bugs](https://github.com/oliverklee/ext-seminars/labels/bug)
 - also switch TypoScript includes to always use `@import`
 - raise all extensions to PHPStan level 9 (without fixing the additionally-found issues)
 - enable the bleeding edge PHPStan rules for all extensions
+- add the crowdfunding campaign announcements to various parts of the seminars, onetimeaccount and feuserextrafields extensions
 
 ### :new_moon: Milestone 2: Tests streamlining
+
+Total required financing: 800€
 
 - switch the seminars tests from `nimut/testing-framework` to `typo3/testing-framework`
   - 79 unit testcases
@@ -52,6 +57,8 @@ All prices listed in the milestones are net prices.
 - stop using `setMethods()` in the tests: 7 (seminars)
 
 ### :new_moon: Milestone 3: Drop old things
+
+Total required financing: 800€
 
 - drop TYPO3 10LTS support
 - drop things marked as deprecated
@@ -70,6 +77,8 @@ All prices listed in the milestones are net prices.
 
 ### :new_moon: Milestone 4: PHPUnit and PHP language level upgrade
 
+Total required financing: 2000€
+
 - switch to the latest TYPO3 Rector version
 - upgrade all extensions to PHPUnit 9
 - upgrade the code use PHP 7.4 language level features
@@ -84,12 +93,16 @@ All prices listed in the milestones are net prices.
 
 ### :new_moon: Milestone 5: Stop calling deprecated code
 
+Total required financing: 2400€
+
 - feuserextrafields: 52 calls
 - oelib: 367 calls
 - onetimeaccount: 7 calls
 - seminars: 367 calls
 
 ### :new_moon: Milestone 6: Basic 12 LTS compatibility for the ecosystem extensions
+
+Total required financing: 1600€
 
 Just get the automated tests and the code to work, but do not make it clean of fix any deprecations. Also update the TCA as needed. Go through all extension scanner warnings and fix the positive cases.
 
@@ -102,6 +115,8 @@ Just get the automated tests and the code to work, but do not make it clean of f
 
 ### :new_moon: Milestone 7: Basic 12 LTS compatibility for seminars
 
+Total required financing: 2400€
+
 Just get the automated tests and the code to work, but do not make it clean of fix any deprecations. Also update the TCA as needed. Go through all extension scanner warnings and fix the positive cases.
 
 - ca. 200 extension scanner warnings
@@ -109,24 +124,45 @@ Just get the automated tests and the code to work, but do not make it clean of f
 
 ### :new_moon: Milestone 8: Rewrite the registration engine
 
+Total required financing: 2400€
+
 This is a dependency of almost every seminars plugin and hence is the main blocker for the migration to Extbase/Fluid. It takes care of processing registrations and unregistations, calculating vacancies, and sending out emails. It has 1216 lines in the current seminars `main` branch. A secondary goal of the rewrite is to avoid race conditions when multiple persons are registering in parallel.
 
+### :new_moon: Milestone 9: Extbase/Fluid rewrite: single view (with configurable fields)
 
-### :new_moon: Milestone 9: Extbase/Fluid rewrite: single view
+Total required financing: 1600€
 
-### :new_moon: Milestone 10: Extbase/Fluid rewrite: list view (without filtering, and without flexible sorting)
+### :new_moon: Milestone 10: Extbase/Fluid rewrite: list view (with configurable columns, but without filtering, and without flexible sorting)
+
+Total required financing: 1600€
 
 ### :new_moon: Milestone 11: Extbase/Fluid rewrite: filter/search form for the list view
 
+Total required financing: 3200€
+
 ### :new_moon: Milestone 12: Extbase/Fluid rewrite: category list
 
-### :new_moon: Milestone 13: Extbase/Fluid rewrite: "my events" list
+Total required financing: 600€
+
+### :new_moon: Milestone 13: Extbase/Fluid rewrite: "my events" list and unregistration functionality
+
+Total required financing: 1600€
 
 ### :new_moon: Milestone 14: Extbase/Fluid rewrite: event headline
 
+Total required financing: 400€
+
 ### :new_moon: Milestone 15: Extbase/Fluid rewrite: FE list of registrations
 
+Total required financing: 800€
+
 ### :new_moon: Milestone 16: Extbase/Fluid rewrite: topic list
+
+Total required financing: 400€
+
+### :new_moon: Milestone 17: Update the extension manuals to the new TYPO3 standards
+
+Total required financing: 2400€
 
 ## :heart: Campaign backers
 
