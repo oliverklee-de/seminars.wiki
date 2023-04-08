@@ -60,6 +60,7 @@ All prices listed in the milestones are net prices.
   - oelib: 49
   - seminars: 16
 - drop support for PHP 7.2 and 7.3
+- move the removal of some deprecated thing one major version later (where it is not practical to update the callers yet)
 
 ### :new_moon: Milestone 4: PHPUnit and PHP language level upgrade
 
@@ -67,6 +68,9 @@ All prices listed in the milestones are net prices.
 - upgrade all extensions to PHPUnit 9
 - upgrade the code use PHP 7.4 language level features
 - add more native type declarations (also with callables)
+- reformat the code with the TYPO3 Core CS-Fixer rules
+- upgrade all extensions to `typo3/testing-framework` V7
+- switch the DB fixtures from XML to CSV
 
 ### :new_moon: Milestone 5: Stop calling deprecated code
 
@@ -74,6 +78,14 @@ All prices listed in the milestones are net prices.
 - oelib: 367
 - onetimeaccount: 7
 - seminars: 367
+
+### :new_moon: Milestone 6: Basic 12 LTS compatibility for the ecosystem extensions
+
+- testing TYPO3 distribution
+- testing site package
+- phpunit
+- oelib
+
 
 ## :heart: Campaign backers
 
