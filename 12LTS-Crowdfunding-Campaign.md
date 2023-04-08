@@ -160,7 +160,11 @@ Total required financing: 800€
 
 Total required financing: 400€
 
-### :new_moon: Milestone 17: Update the extension manuals to the new TYPO3 standards
+### :new_moon: Milestone 17: Avoid warnings and deprecations with TYPO3 12LTS in all extensions
+
+Total required financing: 2400€
+
+### :new_moon: Milestone 18: Update the extension manuals to the new TYPO3 standards
 
 Total required financing: 2400€
 
