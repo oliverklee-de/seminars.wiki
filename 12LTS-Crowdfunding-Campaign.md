@@ -88,13 +88,14 @@ Just get the automated tests and the code to work, but do not make it clean of f
 - phpunit: 1 extension scanner warning, 0 files changes by Rector
 - feuserextrafields: 4 extension scanner warnings, 2 files changed by Rector
 - oelib: 18 extension scanner warnings, 10 files changed by Rector
-- onetimeaccount: 1 extension scanner warning
+- onetimeaccount: 1 extension scanner warning, 1 file changed by Rector
 
 ### :new_moon: Milestone 7: Basic 12 LTS compatibility for seminars
 
 Just get the automated tests and the code to work, but do not make it clean of fix any deprecations. Also update the TCA as needed. Go through all extension scanner warnings and fix the positive cases.
 
 - ca. 200 extension scanner warnings
+- x files changed by Rector
 
 ## :heart: Campaign backers
 
