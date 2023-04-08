@@ -81,6 +81,8 @@ All prices listed in the milestones are net prices.
 
 ### :new_moon: Milestone 6: Basic 12 LTS compatibility for the ecosystem extensions
 
+Just get the automated tests and the code to work, but do not make it clean of fix any deprecations.
+
 - testing TYPO3 distribution
 - testing site package
 - phpunit
