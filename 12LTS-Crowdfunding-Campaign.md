@@ -38,7 +38,7 @@ Total required financing: 1400€
 - [onetimeaccount: 7 bugs](https://github.com/oliverklee/ext-onetimeaccount/labels/bug)
 - [seminars: 23 bugs](https://github.com/oliverklee/ext-seminars/labels/bug)
 - also switch TypoScript includes to always use `@import`
-- raise all extensions to PHPStan level 9 (without fixing the additionally-found issues)
+- raise all extensions to PHPStan level 9 and the bleeding-edge rules (without fixing the additionally-found issues)
 - enable the bleeding edge PHPStan rules for all extensions
 - add the crowdfunding campaign announcements to various parts of the seminars, onetimeaccount and feuserextrafields extensions
 - create and link an example extension that documents how to extend the feuserextrafields and onetimeaccount extensions
