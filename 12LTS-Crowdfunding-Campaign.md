@@ -47,9 +47,9 @@ Financed: 100%
 
 ### :new_moon::money_with_wings: Milestone 2: Tests streamlining
 
-Total required financing: 800€
+Total required financing: 1000€
 
-Financed: 100€ (12,5%)
+Financed: 100€ (10%)
 
 - switch the seminars tests from `nimut/testing-framework` to `typo3/testing-framework`
   - 79 unit testcases
@@ -60,6 +60,7 @@ Financed: 100€ (12,5%)
   - onetimeaccount: 6
   - seminars: 91
 - stop using `setMethods()` in the tests: 7 (seminars)
+- convert the view helper tests to proper functional tests
 
 ### :new_moon: Milestone 3: Drop old things
 
