@@ -30,11 +30,11 @@ You can always increase you pledge, but you cannot reduce or cancel it. After mi
 
 All prices listed in the milestones are net prices.
 
-### :new_moon::money_with_wings: Milestone 1: Fix some open bugs in the extensions, do some cleanup, create a documentation extension
+### :new_moon::moneybag: Milestone 1: Fix some open bugs in the extensions, do some cleanup, create a documentation extension
 
 Total required financing: 1400€
 
-Financed: 1000€ (71%)
+Financed: 100%
 
 - [oelib: 3 bugs](https://github.com/oliverklee/ext-oelib/labels/bug)
 - [onetimeaccount: 7 bugs](https://github.com/oliverklee/ext-onetimeaccount/labels/bug)
@@ -45,9 +45,11 @@ Financed: 1000€ (71%)
 - add the crowdfunding campaign announcements to various parts of the seminars, onetimeaccount and feuserextrafields extensions
 - create and link an example extension that documents how to extend the feuserextrafields and onetimeaccount extensions
 
-### :new_moon: Milestone 2: Tests streamlining
+### :new_moon::money_with_wings: Milestone 2: Tests streamlining
 
 Total required financing: 1000€
+
+Financed: 100€ (10%)
 
 - switch the seminars tests from `nimut/testing-framework` to `typo3/testing-framework`
   - 79 unit testcases
@@ -181,5 +183,6 @@ The tricky part here is removing those parts one by one without breaking anythin
 ## :heart: Campaign backers
 
 - 1000€: [Verein Obstsortensammlung Roggwil](https://www.obstsortensammlung.ch/startseite)
+- 500€: [T3 PREMIUM](https://www.t3premium.de/)
 
 To contribute to the campaign, please send an email with the net sum you would like to pledge (at least 100€), your billing address, your company name and URL (for the list of pledges) to `typo3-coding AT oliverklee DOT de`.
