@@ -53,8 +53,8 @@
   - [ ] check notification email to organizer
   - [ ] check thank-you email to attendee
   - [ ] go to the "my events" page
-  - [ ] unregister + cancel
-  - [ ] unregister + confirm
+  - [ ] unregister from "event for unregistration" + cancel
+  - [ ] unregister from "event for unregistration" + confirm
   - [ ] check notification email to organizer
   - [ ] check thank-you email to attendee
   - [ ] category list
