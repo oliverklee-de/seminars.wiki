@@ -1,6 +1,8 @@
 - [ ] `ddev typo3 database:update` or `ddev typo3cms database:update` (on V11)
 - [ ] `ddev db-import`
 - [ ] `ddev launch typo3`
+- [ ] extension manager
+  - [ ] check that the extension is listed in the EM
 - [ ] TCA
   - [ ] Web > List
   - [ ] select folder "data pool"
