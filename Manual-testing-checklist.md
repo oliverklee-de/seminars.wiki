@@ -26,7 +26,13 @@
   - [ ] duplicate event
   - [ ] delete the duplicate
   - [ ] `ddev mailpit`
-  - [ ] email all attendees
+  - [ ] email all attendees and check email
+  - [ ] show registrations
+  - [ ] edit registration + back
+  - [ ] CSV-export registrations
+  - [ ] check CSV in LibreOffice
+- [ ] FE
+  - [ ] `ddev launch`
 
 Not integrated yet
 
