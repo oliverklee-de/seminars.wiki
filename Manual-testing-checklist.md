@@ -31,23 +31,31 @@
   - [ ] edit registration + back
   - [ ] CSV-export registrations
   - [ ] check CSV in LibreOffice
+  - [ ] scheduler task
+    - [ ] create one-time scheduler task with UID 1
+    - [ ] run task
 - [ ] FE
   - [ ] `ddev launch`
-
-Not integrated yet
-
-- [ ] FE list
-- [ ] FE single view + slug
-- [ ] Category list
-- [ ] Register + email
-- [ ] Unregister + email
-- [ ] BE module: list events
-- [ ] Edit event
-- [ ] Delete event
-- [ ] Duplicate event
-- [ ] list registrations
-- [ ] CSV export registrations by PID
-- [ ] List registrations for event + back 
-- [ ] CSV-export registrations for event
-- [ ] Send email
-- [ ] Scheduler task
+  - [ ] small FE list vire
+  - [ ] FE list view with all columns + back
+  - [ ] click on "TCCD"
+  - [ ] check display
+  - [ ] check "dates for this topic" + back
+  - [ ] click on "Infinite registrations"
+  - [ ] Check display of date + time
+  - [ ] click on registration link and check the redirect to the login page
+  - [ ] log in as attendee/attendee
+  - [ ] click through the registration form, enter a comment, for forward and back
+  - [ ] on the summary page, check that the comment and the FE user data is displayed
+  - [ ] on the thank-you page, check that the flash message is there
+  - [ ] check notification email to organizer
+  - [ ] check thank-you email to attendee
+  - [ ] go to the "my events" page
+  - [ ] unregister + cancel
+  - [ ] unregister + confirm
+  - [ ] check notification email to organizer
+  - [ ] check thank-you email to attendee
+  - [ ] category list
+  - [ ] click on category
+  - [ ] for TCCD, show list of registrations
+  - [ ] log out in the FE
