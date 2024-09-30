@@ -1,4 +1,4 @@
-- [ ] `ddev typo3 database:update` or `ddev typo3cms database:update` (on V11)
+- [ ] `ddev typo3 database:updateschema` or `ddev typo3cms database:updateschema` (on V11)
 - [ ] `ddev db-import`
 - [ ] `ddev launch typo3`
 - [ ] extension manager
