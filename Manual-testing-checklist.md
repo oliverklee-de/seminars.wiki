@@ -33,9 +33,9 @@
   - [ ] edit registration + back
   - [ ] CSV-export registrations
   - [ ] check CSV in LibreOffice
-  - [ ] scheduler task
-    - [ ] create one-time scheduler task with UID 1
-    - [ ] run task
+- [ ] scheduler task
+  - [ ] create one-time scheduler task with UID 1
+  - [ ] run task
 - [ ] FE
   - [ ] `ddev launch`
   - [ ] small FE list view
