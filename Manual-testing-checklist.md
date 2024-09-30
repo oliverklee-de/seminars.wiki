@@ -15,10 +15,21 @@
   - [ ] edit a date
   - [ ] Does is the topic drop-down look okay?
   - [ ] edit the slug, save, re-generate the slug
+- [ ] BE module
+  - [ ] folder "registrations"
+  - [ ] "5 registrations" displayed?
+  - [ ] folder event dates
+  - [ ] Does the table look okay?
+  - [ ] search for "TCCD"
+  - [ ] open event for editing and go back again
+  - [ ] hide and unhide event
+  - [ ] duplicate event
+  - [ ] delete the duplicate
+  - [ ] `ddev mailpit`
+  - [ ] email all attendees
 
-- [ ] Edit event + slug
-- [ ] new date, select topic, slug
-- [ ] update time + places from timeslots
+Not integrated yet
+
 - [ ] FE list
 - [ ] FE single view + slug
 - [ ] Category list
