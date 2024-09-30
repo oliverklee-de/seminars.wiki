@@ -1,8 +1,20 @@
-- [ ] update DB schema
-- [ ] import DB dump
+- [ ] `ddev typo3 database:update` or `ddev typo3cms database:update` (on V11)
+- [ ] `ddev db-import`
+- [ ] `ddev launch typo3`
 - [ ] TCA
-  - [ ] open organizer
-
+  - [ ] Web > List
+  - [ ] select folder "data pool"
+  - [ ] Are the record icons okay?
+  - [ ] Are the table type titles translated?
+  - [ ] edit an organizer
+  - [ ] Do the fields look okay? Are the titles translated?
+  - [ ] select folder "event dates"
+  - [ ] open a single event, click through the tabs and check if the fields look okay
+  - [ ] change the title and re-generate the slug
+  - [ ] add a time slot, save and check if the event start/end date is updated automatically
+  - [ ] edit a date
+  - [ ] Does is the topic drop-down look okay?
+  - [ ] edit the slug, save, re-generate the slug
 
 - [ ] Edit event + slug
 - [ ] new date, select topic, slug
