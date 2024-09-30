@@ -38,7 +38,7 @@
     - [ ] run task
 - [ ] FE
   - [ ] `ddev launch`
-  - [ ] small FE list vire
+  - [ ] small FE list view
   - [ ] FE list view with all columns + back
   - [ ] click on "TCCD"
   - [ ] check display
