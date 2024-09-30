@@ -1,0 +1,24 @@
+- [ ] update DB schema
+- [ ] import DB dump
+- [ ] TCA
+  - [ ] open organizer
+
+
+- [ ] Edit event + slug
+- [ ] new date, select topic, slug
+- [ ] update time + places from timeslots
+- [ ] FE list
+- [ ] FE single view + slug
+- [ ] Category list
+- [ ] Register + email
+- [ ] Unregister + email
+- [ ] BE module: list events
+- [ ] Edit event
+- [ ] Delete event
+- [ ] Duplicate event
+- [ ] list registrations
+- [ ] CSV export registrations by PID
+- [ ] List registrations for event + back 
+- [ ] CSV-export registrations for event
+- [ ] Send email
+- [ ] Scheduler task
