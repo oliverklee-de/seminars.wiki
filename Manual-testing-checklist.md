@@ -27,10 +27,14 @@
   - [ ] hide and unhide event
   - [ ] duplicate event
   - [ ] delete the duplicate
+  - [ ] check flash message for deleting the event
   - [ ] `ddev mailpit`
   - [ ] email all attendees and check email
+  - [ ] check flash message for email
   - [ ] show registrations
   - [ ] edit registration + back
+  - [ ] delete registration
+  - [ ] check flash message for deleting the registration
   - [ ] CSV-export registrations
   - [ ] check CSV in LibreOffice
 - [ ] scheduler task
