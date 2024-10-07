@@ -51,6 +51,7 @@ My contact email address: `typo3 MINUS coding AT oliverklee DOT de`
 - I update the early-access repository regularly to be on top of the latest changes of the public version of the extension.
 - I regularly update the progress counter at this page.
 - Once the financing for the 12LTS-compatible version is complete, I will release a public 12LTS-version of this extension. I will then also start development of a 13LTS-compatible version and provide it in a new branch in the private repository.
+- If you cancel your support, I will remove access for the corresponding GitHub user after the ende of the period that you've paid for.
 
 ## :ticket: Early access tiers
 
