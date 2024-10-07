@@ -56,7 +56,7 @@ My contact email address: `typo3 MINUS coding AT oliverklee DOT de`
 
 The higher the tier you choose, the earlier I will release the public compatible version of this extension.
 
-### :calendar: Monthly
+### :calendar: Monthly support tiers
 
 For the monthly tiers, you'll have access for as long as you are subscribed to the corresponding tier.
 
@@ -84,7 +84,7 @@ All of the above, plus:
 - You help me release the public compatible version event earlier.
 - I list you as a sponsor in the extension manual.
 
-### :moneybag: One-time contributions
+### :moneybag: One-time support tiers
 
 #### L one-time: 2500€ net
 
