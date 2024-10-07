@@ -29,6 +29,7 @@ My contact email address: `typo3 MINUS coding AT oliverklee DOT de`
 1. You either write me an email with the tier you've chosen and your billing address (which means that you'll get the invoices from me)
 1. or you select the corresponding tier on my [GitHub sponsoring page](https://github.com/sponsors/oliverklee) (which means that you'll get the invoices from GitHub)
 1. You then email me the GitHub account with which you'd like to get access to the early-access version, and how you'd like to get mentioned and linked in the release notes or the extension manual.
+1. If you need access for more than one GitHub user, please book multiple support packages.
 1. After I've granted that account access to the private repository, you can add the lines show below to your `composer.json` to use the early-access version.
 1. If you find any issues, please report them in this repository here, not in the private repository.
 1. If you decide that you'd like to cancel your access, you cancel your GitHub sponsoring or write me an email. (I invite you to continue your support even after I've release a 12LTS-compatible version which helps me with maintaining this extension.)
