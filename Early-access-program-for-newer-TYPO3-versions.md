@@ -60,5 +60,44 @@ The higher the tier you choose, the earlier I will release the public compatible
 
 For the monthly tiers, you'll have access for as long as you are subscribed to the corresponding tier.
 
+#### XXS monthly: 50€ net per month
+
+- You get access to the private repository for as long as you continue your subscription.
+
+#### XS monthly: 100€ net per month
+
+All of the above, plus:
+
+- You get access to the add-on extensions for seminars which I'm planning to write, e.g., for creating certificates of attendance or for connecting with the accounting system "Collmex".
+
+#### S monthly: 250€ net per month
+
+All of the above, plus:
+
+- You help me release the public compatible version a bit earlier.
+- I list you as a supporter in the release notes.
+
+#### M monthly: 500€ net per month
+
+All of the above, plus:
+
+- You help me release the public compatible version event earlier.
+- I list you as a sponsor in the extension manual.
+
 ### :moneybag: One-time contributions
 
+#### L one-time: 2500€ net
+
+- You get access to the early-access version of this extension for **one TYPO3 LTS version** (until I release a public compatible version).
+- I list you as a supporter in the release notes until I've released the public version of the extension.
+- I list you as a sponsor in the extension manual.
+- You get access to the add-on extensions for seminars which I'm planning to write, e.g., for creating certificates of attendance or for connecting with the accounting system "Collmex" for 2 years.
+- You support the development of this extension and bring forward the public compatible release of this extension.
+
+#### XL one-time: 5000€ net (or more)
+
+All of the above from "L one-time", plus:
+
+- You get permanent access to the early-access version of this extension for **all TYPO3 LTS versions**.
+- I will list you as a supporter in the release notes for 2 years.
+- You get permanent access to the add-on extensions for seminars which I'm planning to write, e.g., for creating certificates of attendance or for connecting with the accounting system "Collmex".
