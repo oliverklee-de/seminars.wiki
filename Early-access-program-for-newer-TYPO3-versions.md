@@ -36,7 +36,7 @@ My contact email address: `typo3 MINUS coding AT oliverklee DOT de`
 
 ```json
 "require": {
-  "oliverklee/seminars": "dev-early-access",
+  "oliverklee/seminars": "dev-early-access-12lts",
 },
 "repositories": [
   {
