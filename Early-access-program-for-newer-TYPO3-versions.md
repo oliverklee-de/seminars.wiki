@@ -1,6 +1,6 @@
 ## :honeybee: What is this all about?
 
-Maintaining this extension is a lot of work. I did a significant part of that unpaid, but that is not sustainable in the long run.
+Maintaining this extension is a lot of work. I did a significant part of that unpaid, but that is not sustainable.
 
 Particularly, making the extension compatible with new TYPO3 LTS version is a tremendous effort, usually around 10k€ work per TYPO3 LTS version. Finding customers to pay for the whole amount (or two for half of it) via crowdfunding also turned out to be not sustainable. This also lead to compatibility with new TYPO3 LTS versions for this extension coming really late.
 
