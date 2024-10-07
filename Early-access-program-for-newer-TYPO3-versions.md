@@ -6,22 +6,32 @@ Particularly, making the extension compatible with new TYPO3 LTS version is a tr
 
 I want to change that: I have create a version of this extension that is **compatible with TYPO3 12LTS**. This version is available in a **private GitHub repository** to those who take part in the **early access program**.
 
+My contact email address: `typo3 MINUS coding AT oliverklee DOT de`
+
 ## :chart_with_upwards_trend: Current state of financing the 12LTS-compatible version
 
 ![0%](https://progress-bar.xyz/0?0€)
 
 0€ of 10000€ (last updated 2024-10-07)
 
+## :thumbsup: What's in it for you?
+
+- You can get a 12LTS-compatible version of this extension right now.
+- You bring the extension towards a public 12LTS-compatible release.
+- You help support the ongoing maintenance of this extension (including the warm fuzzy feeling for you :love_letter:).
+- Depending on the tier, credits and backlinks in the release notes or the extension manual.
+
 ## :key: How does this work?
 
 ### What you do
 
 1. You select one of the early access tiers.
-2. You either write me an email with the tier you've chosen and your billing address (which means that you'll get the invoices from me)
-3. or you select the corresponding tier on my [GitHub sponsoring page](https://github.com/sponsors/oliverklee) (which means that you'll get the invoices from GitHub)
-4. You then email me the GitHub account with which you'd like to get access to the early-access version.
-5. After I've granted that account access to the private repository, you can add the lines show below to your `composer.json` to use the early-access version.
-6. If you decide that you'd like to cancel your access, you cancel your GitHub sponsoring or write me an email.
+1. You either write me an email with the tier you've chosen and your billing address (which means that you'll get the invoices from me)
+1. or you select the corresponding tier on my [GitHub sponsoring page](https://github.com/sponsors/oliverklee) (which means that you'll get the invoices from GitHub)
+1. You then email me the GitHub account with which you'd like to get access to the early-access version, and how you'd like to get mentioned and linked in the release notes or the extension manual.
+1. After I've granted that account access to the private repository, you can add the lines show below to your `composer.json` to use the early-access version.
+1. If you find any issues, please report them in this repository here, not in the private repository.
+1. If you decide that you'd like to cancel your access, you cancel your GitHub sponsoring or write me an email. (I invite you to continue your support even after I've release a 12LTS-compatible version which helps me with maintaining this extension.)
 
 ```json
 "require": {
@@ -37,9 +47,14 @@ I want to change that: I have create a version of this extension that is **compa
 
 ### What I do
 
-- 
+- I give the corresponding GitHub user access top the private repository once I've received written the invoice or the GitHub sponsoring.
+- I update the early-access repository regularly to be on top of the latest changes of the public version of the extension.
+- I regularly update the progress counter at this page.
+- Once the financing for the 12LTS-compatible version is complete, I will release a public 12LTS-version of this extension. I will then also start development of a 13LTS-compatible version and provide it in a new branch in the private repository.
 
-## Early access tiers
+## :ticket: Early access tiers
+
+The higher the tier you choose, the earlier I will release the public compatible version of this extension.
 
 ### :calendar: Monthly
 
