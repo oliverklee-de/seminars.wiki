@@ -26,7 +26,7 @@ My contact email address: `typo3 MINUS coding AT oliverklee DOT de`
 ### What you do
 
 1. You select one of the early access tiers.
-1. You either write me an email with the tier you've chosen and your billing address (which means that you'll get the invoices from me)
+1. You either write me an email with the tier you've chosen, and (for monthly tiers) if you'd like monthly billing or a multi-month invoice, and your billing address (which means that you'll get the invoices from me)
 1. or you select the corresponding tier on my [GitHub sponsoring page](https://github.com/sponsors/oliverklee) (which means that you'll get the invoices from GitHub)
 1. You then email me the GitHub account with which you'd like to get access to the early-access version, and how you'd like to get mentioned and linked in the release notes or the extension manual.
 1. If you need access for more than one GitHub user, please book multiple support packages.
