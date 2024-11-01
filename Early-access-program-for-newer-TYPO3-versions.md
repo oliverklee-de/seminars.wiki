@@ -10,9 +10,9 @@ My contact email address: `typo3 MINUS coding AT oliverklee DOT de`
 
 ## :chart_with_upwards_trend: Current state of financing the 12LTS-compatible version
 
-![5%](https://progress-bar.xyz/5?500€)
+![7%](https://progress-bar.xyz/7?650€)
 
-500€ of 10000€ (last updated 2024-10-08)
+650€ of 10000€ (last updated 2024-11-01)
 
 ## :thumbsup: What's in it for you?
 
