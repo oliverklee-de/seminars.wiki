@@ -4,20 +4,16 @@ Maintaining this extension is a lot of work. I did a significant part of that un
 
 Particularly, making the extension compatible with new TYPO3 LTS version is a tremendous effort, usually around 10k€ work per TYPO3 LTS version. Finding customers to pay for the whole amount (or two for half of it) via crowdfunding also turned out to be not sustainable. This also lead to compatibility with new TYPO3 LTS versions for this extension coming really late.
 
-I want to change that: I have create a version of this extension that is **compatible with TYPO3 12LTS**. This version is available in a **private GitHub repository** to those who take part in the **early access program**.
+I want to change that: I have create a version of this extension that is **compatible with TYPO3 13LTS**. This version is available in a **private GitHub repository** to those who take part in the **early access program**.
+
+A 13LTS-compatible version is currently in the works
 
 My contact email address: `typo3 MINUS coding AT oliverklee DOT de`
 
-## :chart_with_upwards_trend: Current state of financing the 12LTS-compatible version
-
-![54.5%](https://progress-bar.xyz/55?5450€)
-
-5450€ of 10,000€ (last updated 2026-02-04)
-
 ## :thumbsup: What's in it for you?
 
-- You can get a 12LTS-compatible version of this extension right now.
-- You bring the extension towards a public 12LTS-compatible release.
+- You can get a 12LTS-compatible version of this extension right now, and a 13LTS-compatible version once it is available.
+- You bring the extension towards a public 13LTS-compatible release.
 - You help support the ongoing maintenance of this extension (including the warm fuzzy feeling for you :love_letter:).
 - Depending on the tier, credits and backlinks in the release notes or the extension manual.
 
@@ -50,8 +46,6 @@ My contact email address: `typo3 MINUS coding AT oliverklee DOT de`
 
 - I give the corresponding GitHub user access top the private repository once I've received written the invoice or the GitHub sponsoring.
 - I update the early-access repository regularly to be on top of the latest changes of the public version of the extension.
-- I regularly update the progress counter at this page.
-- Once the financing for the 12LTS-compatible version is complete, I will release a public 12LTS-version of this extension. I will then also start development of a 13LTS-compatible version and provide it in a new branch in the private repository.
 - If you cancel your support, I will remove access for the corresponding GitHub user after the ende of the period that you've paid for.
 
 ## :ticket: Early access tiers
