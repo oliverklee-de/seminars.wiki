@@ -2,7 +2,7 @@
 
 März (und notfalls ein paar Tage im April): 
 
-- [ ] Anmeldeliste im FE-Editor
+- [x] Anmeldeliste im FE-Editor
 - [ ] Konfiguration in den FE-Usern, welche Themen, Referent_innen und Veranstaltungsorte die User im FE-Editor sehen und benutzen können
 
 April:
