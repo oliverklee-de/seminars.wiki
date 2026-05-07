@@ -7,8 +7,8 @@ März, April:
 April, Mai:
 
 - [ ] Die Eingrenzung von Veranstaltern, Veranstaltungsort etc. gemäß Rechtevergabe im Backend (fast done)
-  - [Make it configurable in the FE user for which venues the FE user can create events in the FE editor #4433](https://github.com/oliverklee-de/seminars/issues/4433)
-  - [Make it configurable in the FE user for which speakers the FE user can create events in the FE editor #4432](https://github.com/oliverklee-de/seminars/issues/4432)
+  - [ ] [Make it configurable in the FE user for which venues the FE user can create events in the FE editor #4433](https://github.com/oliverklee-de/seminars/issues/4433)
+  - [ ] [Make it configurable in the FE user for which speakers the FE user can create events in the FE editor #4432](https://github.com/oliverklee-de/seminars/issues/4432)
 
 Mai, Juni:
 
