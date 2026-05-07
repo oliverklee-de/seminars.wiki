@@ -18,11 +18,15 @@ Juni:
   - [ ] [Allow deleting time slots in the FE editor #4961](https://github.com/oliverklee-de/seminars/issues/4961)
   - [ ] [Automatically update the begin and end date from the time slots after updating or deleting an event in the FE editor #4963](https://github.com/oliverklee-de/seminars/issues/4963)
 - [ ] jemanden aus der Warteliste in die reguläre Buchung überführen
+  - [ ] [Allow moving registrations from the waiting list to regular registrations in the FE editor #4630](https://github.com/oliverklee-de/seminars/issues/4630)
 
 Juli:
 
 - [ ] Anmeldungen im FE-Editor komplett löschen
+  - [ ] [Allow deleting registrations in the FE editor #4840](https://github.com/oliverklee-de/seminars/issues/4840)
 - [ ] CSV-Export im FE-Editor
+  - [ ] [Quote the phone number and ZIP code fields in the CSV export #1443](https://github.com/oliverklee-de/seminars/issues/1443)
+  - [ ] [Add CSV export of registrations to the FE editor #4286](https://github.com/oliverklee-de/seminars/issues/4286)
 - [ ] Option, um in der FE-Editor-Liste vergangene Veranstaltungen auszublenden
 
 August:
