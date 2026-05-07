@@ -3,21 +3,30 @@
 März (und notfalls ein paar Tage im April): 
 
 - [x] Anmeldeliste im FE-Editor
-- [ ] Konfiguration in den FE-Usern, welche Themen, Referent_innen und Veranstaltungsorte die User im FE-Editor sehen und benutzen können
 
-April:
+April, Mai:
 
-- [ ] Zeitslots im FE-Editor bearbeiten
-- [ ] Leute im FE-Editor abmelden oder von der Warteliste auf regulär angemeldet verschieben
+- [ ] Die Eingrenzung von Veranstaltern, Veranstaltungsort etc. gemäß Rechtevergabe im Backend (fast done)
 
-Mai:
+Mai, Juni:
 
-- [ ] CSV-Export im FE-Editor
-- [ ] Manager-Features entfernen (die dann nicht mehr gebraucht werden und technisch problematisch sind)
+- [ ] im FE-Editor auch Zeitblöcke anlegen und bearbeiten
+- [ ] jemanden aus der Warteliste in die reguläre Buchung überführen
+- [ ] Anmeldungen im FE-Editor komplett löschen
 
 Juni:
 
-- [ ] Notizen-Feld für Zeitlots
+- [ ] CSV-Export im FE-Editor
+- [ ] Option, um in der FE-Editor-Liste vergangene Veranstaltungen auszublenden
+
+Juli:
+
+- [ ] bei Zeitblöcken Hinweis-Feld hinzufügen
+- [ ] Veranstaltungen im FE-Editor aus- und wieder einblenden
 - [ ] Handbuch updaten für die neue/geänderte Funktionalität
+
+August:
+
 - [ ] Validierung im FE-Editor verbessern
 - [ ] Barrierefreiheits-Fixes im FE-Editor
+- [ ] alten Code entfernen, der jetzt nicht mehr benötigt wird
