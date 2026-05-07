@@ -1,6 +1,6 @@
 [Kanban board for the FE editor features](https://github.com/users/oliverklee/projects/10)
 
-März (und notfalls ein paar Tage im April): 
+März, April:
 
 - [x] Anmeldeliste im FE-Editor
 
@@ -12,10 +12,10 @@ Mai, Juni:
 
 - [ ] im FE-Editor auch Zeitblöcke anlegen und bearbeiten
 - [ ] jemanden aus der Warteliste in die reguläre Buchung überführen
-- [ ] Anmeldungen im FE-Editor komplett löschen
 
 Juni:
 
+- [ ] Anmeldungen im FE-Editor komplett löschen
 - [ ] CSV-Export im FE-Editor
 - [ ] Option, um in der FE-Editor-Liste vergangene Veranstaltungen auszublenden
 
@@ -23,10 +23,10 @@ Juli:
 
 - [ ] bei Zeitblöcken Hinweis-Feld hinzufügen
 - [ ] Veranstaltungen im FE-Editor aus- und wieder einblenden
-- [ ] Handbuch updaten für die neue/geänderte Funktionalität
 
 August:
 
 - [ ] Validierung im FE-Editor verbessern
 - [ ] Barrierefreiheits-Fixes im FE-Editor
+- [ ] Handbuch updaten für die neue/geänderte Funktionalität
 - [ ] alten Code entfernen, der jetzt nicht mehr benötigt wird
