@@ -10,7 +10,7 @@ April, Mai:
   - [ ] [Make it configurable in the FE user for which venues the FE user can create events in the FE editor #4433](https://github.com/oliverklee-de/seminars/issues/4433)
   - [ ] [Make it configurable in the FE user for which speakers the FE user can create events in the FE editor #4432](https://github.com/oliverklee-de/seminars/issues/4432)
 
-Mai, Juni:
+Juni:
 
 - [ ] im FE-Editor auch Zeitblöcke anlegen und bearbeiten
   - [ ] [Allow editing existing time slots in the FE editor #4629](https://github.com/oliverklee-de/seminars/issues/4629)
@@ -19,18 +19,18 @@ Mai, Juni:
   - [ ] [Automatically update the begin and end date from the time slots after updating or deleting an event in the FE editor #4963](https://github.com/oliverklee-de/seminars/issues/4963)
 - [ ] jemanden aus der Warteliste in die reguläre Buchung überführen
 
-Juni:
+Juli:
 
 - [ ] Anmeldungen im FE-Editor komplett löschen
 - [ ] CSV-Export im FE-Editor
 - [ ] Option, um in der FE-Editor-Liste vergangene Veranstaltungen auszublenden
 
-Juli:
+August:
 
 - [ ] bei Zeitblöcken Hinweis-Feld hinzufügen
 - [ ] Veranstaltungen im FE-Editor aus- und wieder einblenden
 
-August:
+September:
 
 - [ ] Validierung im FE-Editor verbessern
 - [ ] Barrierefreiheits-Fixes im FE-Editor
