@@ -13,6 +13,10 @@ April, Mai:
 Mai, Juni:
 
 - [ ] im FE-Editor auch Zeitblöcke anlegen und bearbeiten
+  - [ ] [Allow editing existing time slots in the FE editor #4629](https://github.com/oliverklee-de/seminars/issues/4629)
+  - [ ] [Allow creating new time slots in the FE editor #4962](https://github.com/oliverklee-de/seminars/issues/4962)
+  - [ ] [Allow deleting time slots in the FE editor #4961](https://github.com/oliverklee-de/seminars/issues/4961)
+  - [ ] [Automatically update the begin and end date from the time slots after updating or deleting an event in the FE editor #4963](https://github.com/oliverklee-de/seminars/issues/4963)
 - [ ] jemanden aus der Warteliste in die reguläre Buchung überführen
 
 Juni:
