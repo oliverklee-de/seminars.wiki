@@ -12,12 +12,12 @@ Mai:
 
 Juli:
 
-- [ ] im FE-Editor auch Zeitblöcke anlegen und bearbeiten
+- [ ] im FE-Editor auch Zeitblöcke anlegen und bearbeiten (**blockiert durch Tickets, die Teil eines anderen Kundenprojekt sind**)
   - [ ] [Allow editing existing time slots in the FE editor #4629](https://github.com/oliverklee-de/seminars/issues/4629)
   - [ ] [Allow creating new time slots in the FE editor #4962](https://github.com/oliverklee-de/seminars/issues/4962)
   - [ ] [Allow deleting time slots in the FE editor #4961](https://github.com/oliverklee-de/seminars/issues/4961)
   - [ ] [Automatically update the begin and end date from the time slots after updating or deleting an event in the FE editor #4963](https://github.com/oliverklee-de/seminars/issues/4963)
-- [ ] jemanden aus der Warteliste in die reguläre Buchung überführen
+- [ ] jemanden aus der Warteliste in die reguläre Buchung überführen (**blockiert durch Tickets, die Teil eines anderen Kundenprojekt sind**)
   - [ ] [Allow moving registrations from the waiting list to regular registrations in the FE editor #4630](https://github.com/oliverklee-de/seminars/issues/4630)
 
 August:
