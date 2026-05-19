@@ -38,6 +38,10 @@ September:
 - [ ] bei Zeitblöcken Hinweis-Feld hinzufügen
   - [ ] [Add a multi-line-field "note" to time slots #4632](https://github.com/oliverklee-de/seminars/issues/4632)
 - [ ] Veranstaltungen im FE-Editor aus- und wieder einblenden
+  - [ ] [Switch the FE editor actions for events from models to event UIDs #5055](https://github.com/oliverklee-de/seminars/issues/5055)
+  - [ ] [Also list hidden events in the FE editor lists #5056](https://github.com/oliverklee-de/seminars/issues/5056)
+  - [ ] [Visually mark visible and hidden events in the FE editor list #5057](https://github.com/oliverklee-de/seminars/issues/5057)
+  - [ ] [Allow hiding and unhiding events in the FE editor #4841](https://github.com/oliverklee-de/seminars/issues/4841)
 
 Oktober:
 
