@@ -10,7 +10,7 @@ Mai:
   - [ ] [Make it configurable in the FE user for which venues the FE user can create events in the FE editor #4433](https://github.com/oliverklee-de/seminars/issues/4433)
   - [ ] [Make it configurable in the FE user for which speakers the FE user can create events in the FE editor #4432](https://github.com/oliverklee-de/seminars/issues/4432)
 
-Juli:
+Juni/Juli:
 
 - [ ] im FE-Editor auch Zeitblöcke anlegen und bearbeiten (**blockiert durch Tickets, die Teil eines anderen Kundenprojekt sind**)
   - [ ] [Allow editing existing time slots in the FE editor #4629](https://github.com/oliverklee-de/seminars/issues/4629)
