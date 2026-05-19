@@ -36,6 +36,7 @@ August:
 September:
 
 - [ ] bei Zeitblöcken Hinweis-Feld hinzufügen
+  - [ ] [Add a multi-line-field "note" to time slots #4632](https://github.com/oliverklee-de/seminars/issues/4632)
 - [ ] Veranstaltungen im FE-Editor aus- und wieder einblenden
 
 Oktober:
