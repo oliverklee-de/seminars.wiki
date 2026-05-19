@@ -28,6 +28,10 @@ August:
   - [ ] [Quote the phone number and ZIP code fields in the CSV export #1443](https://github.com/oliverklee-de/seminars/issues/1443)
   - [ ] [Add CSV export of registrations to the FE editor #4286](https://github.com/oliverklee-de/seminars/issues/4286)
 - [ ] Option, um in der FE-Editor-Liste vergangene Veranstaltungen auszublenden
+  - [ ] [Add time-specific methods to `EventRepository` for the FE editor #5048](https://github.com/oliverklee-de/seminars/issues/5048)
+  - [ ] [Split the FE editor lists into two lists #5049](https://github.com/oliverklee-de/seminars/issues/5049)
+  - [ ] [Drop the unused `EventRepository::findPastSingleEventsAndEventDatesByOwnerUid` #5050](https://github.com/oliverklee-de/seminars/issues/5050)
+  - [ ] [Allow hiding past events in the editor FE list view #5051](https://github.com/oliverklee-de/seminars/issues/5051)
 
 September:
 
