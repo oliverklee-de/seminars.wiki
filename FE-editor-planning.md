@@ -58,10 +58,8 @@ Oktober:
       - [ ] [Add `aria-required="true"` to required fields to improve accessibility #1130](https://github.com/oliverklee-de/onetimeaccount/issues/1130)
       - [ ] [Use the `aria-errormessage` attribute for error messages specific to a field #1139](https://github.com/oliverklee-de/onetimeaccount/issues/1139)
       - [ ] [Replace usage of all `text-right` CSS classes with `text-end` #1134](https://github.com/oliverklee-de/onetimeaccount/issues/1134)
-  - [ ] Handbuch updaten für die neue/geänderte Funktionalität
-    - [ ] 
   - [ ] alten Code entfernen, der jetzt nicht mehr benötigt wird
-    - [ ] 
-    - [ ] 
-    - [ ] 
-    - [ ] 
+    - [ ] [Drop the "my managed events" view and the access to the list of registered persons #4641](https://github.com/oliverklee-de/seminars/issues/4641)
+    - [ ] [Drop the "event manager"/"VIP" association from events #4642](https://github.com/oliverklee-de/seminars/issues/4642)
+  - [ ] Handbuch updaten für die neue/geänderte Funktionalität
+    - [ ] [Update the manual for the new FE editor features and the removed VIP functionality #4680](https://github.com/oliverklee-de/seminars/issues/4680)
