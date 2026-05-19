@@ -47,6 +47,21 @@ Oktober:
 
 - [ ] Abschlussarbeiten
   - [ ] Validierung im FE-Editor verbessern
-  - [ ] Barrierefreiheits-Fixes im FE-Editor
+    - [ ] [Add functional tests for the Extbase model property validations #5046](https://github.com/oliverklee-de/seminars/issues/5046)
+    - [ ] [Add Extbase validation for event dates having a topic #4418](https://github.com/oliverklee-de/seminars/issues/4418)
+  - [ ] Barrierefreiheits-Fixes bei onetimeaccount und im FE-Editor (um den entsprechenden Gesetze zu genügen)
+    - [ ] seminars
+      - [ ] [Make the checkbox groups in the FE editor accessible #4397](https://github.com/oliverklee-de/seminars/issues/4397)
+      - [ ] [Replace usage of all `text-right` CSS classes with `text-end` #4569](https://github.com/oliverklee-de/seminars/issues/4569)
+      - [ ] [Add `aria-required="true"` to required fields to improve accessibility #4554](https://github.com/oliverklee-de/seminars/issues/4554)
+    - [ ] onetimeaccount
+      - [ ] [Add `aria-required="true"` to required fields to improve accessibility #1130](https://github.com/oliverklee-de/onetimeaccount/issues/1130)
+      - [ ] [Use the `aria-errormessage` attribute for error messages specific to a field #1139](https://github.com/oliverklee-de/onetimeaccount/issues/1139)
+      - [ ] [Replace usage of all `text-right` CSS classes with `text-end` #1134](https://github.com/oliverklee-de/onetimeaccount/issues/1134)
   - [ ] Handbuch updaten für die neue/geänderte Funktionalität
+    - [ ] 
   - [ ] alten Code entfernen, der jetzt nicht mehr benötigt wird
+    - [ ] 
+    - [ ] 
+    - [ ] 
+    - [ ] 
