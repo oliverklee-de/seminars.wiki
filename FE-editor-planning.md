@@ -40,7 +40,8 @@ September:
 
 Oktober:
 
-- [ ] Validierung im FE-Editor verbessern
-- [ ] Barrierefreiheits-Fixes im FE-Editor
-- [ ] Handbuch updaten für die neue/geänderte Funktionalität
-- [ ] alten Code entfernen, der jetzt nicht mehr benötigt wird
+- [ ] Abschlussarbeiten
+  - [ ] Validierung im FE-Editor verbessern
+  - [ ] Barrierefreiheits-Fixes im FE-Editor
+  - [ ] Handbuch updaten für die neue/geänderte Funktionalität
+  - [ ] alten Code entfernen, der jetzt nicht mehr benötigt wird
