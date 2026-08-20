@@ -4,16 +4,13 @@ Maintaining this extension is a lot of work. I did a significant part of that un
 
 Particularly, making the extension compatible with new TYPO3 LTS version is a tremendous effort, usually around 10k€ work per TYPO3 LTS version. Finding customers to pay for the whole amount (or two for half of it) via crowdfunding also turned out to be not sustainable. This also lead to compatibility with new TYPO3 LTS versions for this extension coming really late.
 
-I want to change that: I have create a version of this extension that is **compatible with TYPO3 13LTS**. This version is available in a **private GitHub repository** to those who take part in the **early access program**.
-
-A 13LTS-compatible version is currently in the works
+I want to change that: I have created a version of this extension that is **compatible with TYPO3 12LTS and 13LTS**. This version is available in a **private GitHub repository** to those who take part in the **early access program**.
 
 My contact email address: `typo3 MINUS coding AT oliverklee DOT de`
 
 ## :thumbsup: What's in it for you?
 
-- You can get a 12LTS-compatible version of this extension right now, and a 13LTS-compatible version once it is available.
-- You bring the extension towards a public 13LTS-compatible release.
+- You can get a 12LTS-/13LTS-compatible version of this extension right now.
 - You help support the ongoing maintenance of this extension (including the warm fuzzy feeling for you :love_letter:).
 - Depending on the tier, credits and backlinks in the release notes or the extension manual.
 
@@ -24,29 +21,14 @@ My contact email address: `typo3 MINUS coding AT oliverklee DOT de`
 1. You select one of the early access tiers.
 1. You either write me an email with the tier you've chosen, and (for monthly tiers) if you'd like monthly billing or a multi-month invoice, and your billing address (which means that you'll get the invoices from me)
 1. or you select the corresponding tier on my [GitHub sponsoring page](https://github.com/sponsors/oliverklee) (which means that you'll get the invoices from GitHub)
-1. You then email me the GitHub account with which you'd like to get access to the early-access version, and how you'd like to get mentioned and linked in the release notes or the extension manual.
-1. If you need access for more than one GitHub user, please book multiple support packages.
-1. After I've granted that account access to the private repository, you can add the lines show below to your `composer.json` to use the early-access version.
+1. I'll then set up access for you and email your the Composer setup and access token.
 1. If you find any issues, please report them in this repository here, not in the private repository.
-1. If you decide that you'd like to cancel your access, you cancel your GitHub sponsoring or write me an email. (I invite you to continue your support even after I've release a 12LTS-compatible version which helps me with maintaining this extension.)
-
-```json
-"require": {
-  "oliverklee/seminars": "dev-early-access-12lts",
-},
-"repositories": [
-  {
-    "type": "vcs",
-    "url": "https://github.com/oliverklee/seminars-early-access.git"
-  }
-],
-```
 
 ### What I do
 
-- I give the corresponding GitHub user access top the private repository once I've received written the invoice or the GitHub sponsoring.
+- I give the corresponding GitHub user access to the private repository once I've written the invoice or received the GitHub sponsoring.
 - I update the early-access repository regularly to be on top of the latest changes of the public version of the extension.
-- If you cancel your support, I will remove access for the corresponding GitHub user after the ende of the period that you've paid for.
+- If you cancel your support, I will remove your access after the end of the period that you've paid for.
 
 ## :ticket: Early access tiers
 
