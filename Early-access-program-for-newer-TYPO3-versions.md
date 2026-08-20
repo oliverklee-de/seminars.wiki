@@ -26,7 +26,6 @@ My contact email address: `typo3 MINUS coding AT oliverklee DOT de`
 
 ### What I do
 
-- I give the corresponding GitHub user access to the private repository once I've written the invoice or received the GitHub sponsoring.
 - I update the early-access repository regularly to be on top of the latest changes of the public version of the extension.
 - If you cancel your support, I will remove your access after the end of the period that you've paid for.
 
